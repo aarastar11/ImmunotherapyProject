@@ -1,0 +1,1502 @@
+drug,adverse_event,count,PRR
+ipilimumab,Probiotic therapy,13,160.19936708860757
+lifileucel,Myopericarditis,4,116.11560283687945
+ipilimumab,Small intestinal stenosis,17,104.7457400194742
+ipilimumab,Discoloured vomit,6,73.9381694255112
+ipilimumab,Intestinal intraepithelial lymphocytes increased,15,61.61514118792601
+ipilimumab,Microvillous inclusion disease,14,57.50746510873093
+pembrolizumab,Vascular access site complication,9,53.991598288249385
+pembrolizumab,Vascular access complication,47,53.991598288249385
+ipilimumab,Precursor T-lymphoblastic lymphoma/leukaemia,4,49.292112950340794
+ipilimumab,Bone infarction,4,49.292112950340794
+ipilimumab,Lipase decreased,4,49.292112950340794
+ipilimumab,Cryptitis,15,46.2113558909445
+lifileucel,Acidosis,3,40.19386252045826
+pembrolizumab,Gastrointestinal anastomotic leak,34,39.05775195320168
+pembrolizumab,Platelet count abnormal,33,37.908994542813396
+lifileucel,Haemorrhage intracranial,5,37.058171118153005
+ipilimumab,Body mass index increased,3,36.9690847127556
+ipilimumab,Dysbiosis,3,36.9690847127556
+ipilimumab,Scar pain,3,36.9690847127556
+ipilimumab,Chronic graft versus host disease in skin,3,36.9690847127556
+ipilimumab,Biopsy,9,36.969084712755595
+lifileucel,Atrial flutter,3,33.71098146877145
+lifileucel,Sinus tachycardia,6,32.15509001636661
+ipilimumab,Epididymitis,7,28.753732554365467
+pembrolizumab,Supraventricular extrasystoles,25,28.718935259707116
+nivolumab,Immune-mediated pneumonitis,24,28.55156962633025
+pembrolizumab,Diastolic dysfunction,47,26.995799144124693
+lifileucel,Capillary leak syndrome,4,26.795908346972176
+pembrolizumab,Weight abnormal,23,26.42142043893055
+ipilimumab,Erosive duodenitis,15,26.406489080539714
+pembrolizumab,Unmasking of previously unidentified disease,22,25.272663028542265
+nivolumab,Investigation abnormal,3,24.98262342303897
+nivolumab,Intussusception,3,24.98262342303897
+nivolumab,Intraocular pressure increased,21,24.98262342303897
+nivolumab,Renal cancer metastatic,21,24.98262342303897
+ipilimumab,Wrist fracture,8,24.646056475170397
+ipilimumab,Parvovirus infection,4,24.646056475170397
+pembrolizumab,Aortic valve calcification,20,22.97514820776569
+nivolumab,Intervertebral disc protrusion,19,22.60332595417811
+ipilimumab,Faecal calprotectin increased,16,21.90760575570702
+pembrolizumab,Colitis ischaemic,19,21.82639079737741
+lifileucel,Pulmonary oedema,7,20.841262047645028
+ipilimumab,Lymphocyte count increased,15,20.538380395975334
+ipilimumab,Central nervous system necrosis,5,20.53838039597533
+ipilimumab,Protein-losing gastroenteropathy,5,20.53838039597533
+ipilimumab,Herpes simplex reactivation,5,20.53838039597533
+ipilimumab,Jejunal ulcer,5,20.53838039597533
+ipilimumab,Product adhesion issue,5,20.53838039597533
+nivolumab,Furuncle,17,20.22402848531726
+lifileucel,Upper gastrointestinal haemorrhage,4,20.194017884674686
+ipilimumab,Radiation associated pain,8,19.71684518013632
+pembrolizumab,Breast tumour excision,6,19.52887597660084
+pembrolizumab,Breast necrosis,5,19.52887597660084
+pembrolizumab,Breast cancer recurrent,17,19.52887597660084
+pembrolizumab,Acute promyelocytic leukaemia,17,19.52887597660084
+pembrolizumab,Breast operation,3,19.52887597660084
+pembrolizumab,Breast disorder,3,19.52887597660084
+pembrolizumab,Breast conserving surgery,21,19.52887597660084
+pembrolizumab,Surgery,66,18.954497271406698
+lifileucel,Acute respiratory failure,8,18.829557216791258
+ipilimumab,Scrotal oedema,3,18.4845423563778
+ipilimumab,Skin turgor decreased,3,18.4845423563778
+ipilimumab,Prurigo,3,18.4845423563778
+nivolumab,Leukoderma,15,17.844731016456404
+ipilimumab,Brain radiation necrosis,7,17.25223953261928
+pembrolizumab,Axillary lymphadenectomy,15,17.23136115582427
+pembrolizumab,Respiratory alkalosis,15,17.23136115582427
+pembrolizumab,Hypereosinophilic syndrome,15,17.23136115582427
+ipilimumab,Apoptosis,15,16.80412941488891
+lifileucel,Metabolic acidosis,3,16.587943262411347
+ipilimumab,Painful respiration,4,16.430704316780265
+ipilimumab,Mood swings,4,16.430704316780265
+pembrolizumab,Pulse abnormal,14,16.082603745435986
+lifileucel,Lymphocyte count decreased,4,16.015945218879924
+ipilimumab,Pancreatic toxicity,9,15.843893448323827
+pembrolizumab,Eastern Cooperative Oncology Group performance status worsened,55,15.795414392838914
+lifileucel,Chills,11,15.576483307386264
+nivolumab,Kidney transplant rejection,13,15.46543354759555
+nivolumab,Klebsiella bacteraemia,4,15.46543354759555
+nivolumab,Spinal disorder,13,15.46543354759555
+nivolumab,Toothache,13,15.46543354759555
+nivolumab,Tongue discomfort,13,15.46543354759555
+pembrolizumab,Gastroduodenal ulcer,13,14.933846335047702
+pembrolizumab,Blood triglycerides increased,13,14.933846335047702
+pembrolizumab,Invasive ductal breast carcinoma,13,14.933846335047702
+pembrolizumab,Blood urea decreased,20,14.933846335047702
+lifileucel,Tumour lysis syndrome,3,14.315622267560476
+nivolumab,Diabetic ketoacidotic hyperglycaemic coma,12,14.275784813165124
+lifileucel,Atelectasis,3,13.93387234042553
+pembrolizumab,Pleural thickening,12,13.785088924659416
+pembrolizumab,Lymphoma,24,13.785088924659416
+lifileucel,Hypoxia,10,13.245125798883585
+pembrolizumab,Cutaneous lupus erythematosus,23,13.210710219465275
+pembrolizumab,Lung lobectomy,23,13.210710219465275
+lifileucel,Cytokine release syndrome,10,13.145162585307105
+nivolumab,Autoimmune neuropathy,11,13.086136078734697
+nivolumab,Thyroid hormones increased,11,13.086136078734697
+nivolumab,Pulmonary congestion,11,13.086136078734697
+nivolumab,Brain stem haemorrhage,11,13.086136078734697
+pembrolizumab,N-terminal prohormone brain natriuretic peptide increased,11,12.636331514271133
+pembrolizumab,Nail bed disorder,4,12.636331514271133
+pembrolizumab,Hyperamylasaemia,11,12.636331514271133
+ipilimumab,Adrenomegaly,3,12.3230282375852
+ipilimumab,Sedation,3,12.3230282375852
+ipilimumab,Detachment of retinal pigment epithelium,3,12.3230282375852
+ipilimumab,Exfoliative rash,3,12.3230282375852
+ipilimumab,Blood testosterone decreased,3,12.3230282375852
+ipilimumab,Communication disorder,3,12.3230282375852
+ipilimumab,Body temperature decreased,5,12.3230282375852
+ipilimumab,Expired product administered,3,12.3230282375852
+ipilimumab,Libido decreased,3,12.3230282375852
+ipilimumab,Heparin-induced thrombocytopenia,4,12.323028237585198
+ipilimumab,Yersinia infection,4,12.323028237585198
+lifileucel,Multiple organ dysfunction syndrome,8,12.276539506982848
+pembrolizumab,Febrile bone marrow aplasia,83,11.918358132778453
+nivolumab,Suicidal ideation,10,11.89648734430427
+nivolumab,Restless legs syndrome,10,11.89648734430427
+nivolumab,Melanocytic naevus,20,11.89648734430427
+nivolumab,Tumour thrombosis,10,11.89648734430427
+nivolumab,Nonspecific reaction,10,11.89648734430427
+nivolumab,Brain neoplasm,30,11.89648734430427
+nivolumab,Cystoid macular oedema,10,11.89648734430427
+nivolumab,Acute pulmonary oedema,10,11.89648734430427
+nivolumab,Joint effusion,10,11.89648734430427
+nivolumab,Gastrointestinal ulcer,10,11.89648734430427
+lifileucel,Cytopenia,3,11.611560283687941
+pembrolizumab,Prosthesis implantation,3,11.487574103882846
+pembrolizumab,Prostatic specific antigen increased,10,11.487574103882846
+pembrolizumab,Amaurosis,10,11.487574103882846
+pembrolizumab,Transitional cell carcinoma metastatic,10,11.487574103882846
+pembrolizumab,Paratracheal lymphadenopathy,10,11.487574103882846
+pembrolizumab,Transitional cell carcinoma,10,11.487574103882846
+nivolumab,Splenic artery aneurysm,4,11.301662977089055
+nivolumab,Splenic abscess,5,11.301662977089055
+nivolumab,Gout,19,11.301662977089055
+nivolumab,Sneezing,19,11.301662977089055
+nivolumab,Spinal stenosis,19,11.301662977089055
+nivolumab,Spleen disorder,3,11.301662977089055
+pembrolizumab,Product use issue,472,11.065581585781029
+ipilimumab,Autoimmune dermatitis,7,10.78264970788705
+nivolumab,Pleuritic pain,9,10.706838609873842
+nivolumab,Prostatitis,9,10.706838609873842
+nivolumab,Protein deficiency,6,10.706838609873842
+nivolumab,Nodular regenerative hyperplasia,9,10.706838609873842
+nivolumab,Metastases to abdominal cavity,9,10.706838609873842
+nivolumab,Toxic neuropathy,18,10.706838609873842
+nivolumab,Anal inflammation,9,10.706838609873842
+nivolumab,Aortic valve sclerosis,9,10.706838609873842
+nivolumab,Acute graft versus host disease,9,10.706838609873842
+nivolumab,Aortic valve stenosis,9,10.706838609873842
+nivolumab,Heart rate irregular,9,10.706838609873842
+nivolumab,Prescribed overdose,106,10.508563820802104
+nivolumab,Prescribed underdose,166,10.393773153444783
+pembrolizumab,Atrioventricular block first degree,9,10.338816693494563
+pembrolizumab,Device malfunction,9,10.338816693494563
+pembrolizumab,Aplasia,9,10.338816693494563
+pembrolizumab,Gastrostomy,9,10.338816693494563
+pembrolizumab,Treatment delayed,9,10.338816693494563
+nivolumab,Decubitus ulcer,26,10.310289031730369
+ipilimumab,Hypercalcaemia of malignancy,5,10.269190197987665
+nivolumab,Pancreatic enzymes increased,17,10.11201424265863
+pembrolizumab,Urinary tract infection enterococcal,26,9.955897556698469
+lifileucel,Encephalopathy,5,9.896216150870407
+ipilimumab,Erythema nodosum,4,9.85842259006816
+pembrolizumab,Cytomegalovirus viraemia,17,9.76443798830042
+pembrolizumab,Behaviour disorder,25,9.572978419902373
+nivolumab,Thyroid function test abnormal,24,9.517189875443417
+nivolumab,Portal shunt,3,9.517189875443416
+nivolumab,CD4 lymphocytes decreased,8,9.517189875443416
+nivolumab,Clear cell renal cell carcinoma,16,9.517189875443416
+nivolumab,Systemic candida,8,9.517189875443416
+nivolumab,Portal hypertension,16,9.517189875443416
+nivolumab,Non-cardiogenic pulmonary oedema,8,9.517189875443416
+pembrolizumab,Inflammatory marker increased,41,9.419810765183936
+ipilimumab,Lupus nephritis,3,9.2422711781889
+ipilimumab,Helicobacter test positive,3,9.2422711781889
+ipilimumab,Exercise tolerance decreased,3,9.2422711781889
+ipilimumab,Hypogonadism,6,9.2422711781889
+ipilimumab,Acute motor axonal neuropathy,3,9.2422711781889
+pembrolizumab,Duodenal perforation,16,9.190059283106278
+pembrolizumab,Carcinoembryonic antigen increased,8,9.190059283106278
+pembrolizumab,Alpha haemolytic streptococcal infection,8,9.190059283106278
+pembrolizumab,Red cell distribution width increased,24,9.190059283106278
+pembrolizumab,Refusal of treatment by patient,7,9.190059283106278
+pembrolizumab,Pneumonia haemophilus,8,9.190059283106278
+pembrolizumab,Idiopathic pulmonary fibrosis,8,9.190059283106278
+pembrolizumab,Retinal vein occlusion,8,9.190059283106278
+pembrolizumab,Brain abscess,8,9.190059283106278
+nivolumab,Sensitive skin,23,9.120640297299941
+lifileucel,Neutrophil count decreased,7,9.098610670053986
+nivolumab,Autoimmune disorder,349,9.025813224265631
+nivolumab,Gingival pain,15,8.922365508228202
+nivolumab,Parkinsonism,15,8.922365508228202
+ipilimumab,Acute febrile neutrophilic dermatosis,5,8.802163026846571
+ipilimumab,Metastatic malignant melanoma,54,8.755835853021063
+nivolumab,Renal cell carcinoma,65,8.591907526441972
+lifileucel,Hypotension,15,8.565905127310776
+pembrolizumab,Protein total decreased,29,8.328491225315064
+nivolumab,Mood altered,21,8.32754114101299
+nivolumab,Mucous membrane pemphigoid,7,8.327541141012988
+nivolumab,Intraductal papillary mucinous neoplasm,7,8.327541141012988
+nivolumab,Blood pressure diastolic decreased,7,8.327541141012988
+nivolumab,Pruritus genital,7,8.327541141012988
+nivolumab,Gingival recession,7,8.327541141012988
+nivolumab,Femoral neck fracture,7,8.327541141012988
+nivolumab,Intracranial tumour haemorrhage,14,8.327541141012988
+nivolumab,Postoperative wound complication,7,8.327541141012988
+nivolumab,Bedridden,7,8.327541141012988
+nivolumab,Renal vasculitis,7,8.327541141012988
+nivolumab,Lymph node pain,7,8.327541141012988
+nivolumab,Electrocardiogram ST segment elevation,7,8.327541141012988
+nivolumab,Medical device site infection,7,8.327541141012988
+nivolumab,Hernia,14,8.327541141012988
+nivolumab,Electrocardiogram T wave peaked,4,8.327541141012988
+lifileucel,Tachycardia,5,8.21572661581694
+ipilimumab,Blood corticotrophin abnormal,4,8.215352158390132
+pembrolizumab,Gastrointestinal injury,7,8.041301872717993
+pembrolizumab,CSF protein increased,7,8.041301872717993
+pembrolizumab,Chemotherapy,7,8.041301872717993
+pembrolizumab,Urine abnormality,7,8.041301872717993
+pembrolizumab,Aortic stenosis,21,8.041301872717993
+pembrolizumab,Cystitis radiation,7,8.041301872717993
+pembrolizumab,Aortic thrombosis,7,8.041301872717993
+pembrolizumab,Bacterial translocation,7,8.041301872717993
+pembrolizumab,Mucocutaneous rash,7,8.041301872717993
+pembrolizumab,Ejection fraction abnormal,7,8.041301872717993
+pembrolizumab,Primary hypothyroidism,7,8.041301872717993
+pembrolizumab,Urine analysis abnormal,5,8.041301872717993
+pembrolizumab,Post procedural oedema,7,8.041301872717993
+pembrolizumab,Blood chloride decreased,28,8.041301872717993
+pembrolizumab,Breast cancer metastatic,7,8.041301872717993
+pembrolizumab,Underdose,34,7.8115503906403365
+lifileucel,Cardiac arrest,4,7.7842862237014145
+pembrolizumab,Granulocytopenia,27,7.754112520120922
+nivolumab,Enterococcal infection,13,7.732716773797775
+nivolumab,Enterococcal bacteraemia,13,7.732716773797775
+ipilimumab,Benign prostatic hyperplasia,5,7.701892648490749
+ipilimumab,Tendon rupture,8,7.583401992360122
+nivolumab,Throat irritation,19,7.534441984726037
+pembrolizumab,Positron emission tomogram abnormal,13,7.466923167523851
+pembrolizumab,Lymph node fibrosis,4,7.466923167523851
+pembrolizumab,Lupus-like syndrome,26,7.466923167523851
+pembrolizumab,Lymphadenectomy,20,7.466923167523851
+pembrolizumab,Incorrect dose administered,71,7.41470692159711
+ipilimumab,Tertiary adrenal insufficiency,3,7.393816942551121
+ipilimumab,Perirectal abscess,3,7.393816942551121
+ipilimumab,Staring,3,7.393816942551121
+ipilimumab,Upper limb fracture,3,7.393816942551121
+ipilimumab,Rectal abscess,3,7.393816942551121
+pembrolizumab,Petechiae,19,7.275463599125803
+pembrolizumab,Tumour invasion,3,7.275463599125803
+pembrolizumab,Skin plaque,19,7.275463599125803
+pembrolizumab,Tumour hyperprogression,38,7.275463599125803
+ipilimumab,Rheumatic disorder,10,7.248840139755999
+pembrolizumab,Renal-limited thrombotic microangiopathy,4,7.169830733802741
+pembrolizumab,Renal tubular necrosis,181,7.169830733802741
+nivolumab,Gastric disorder,18,7.137892406582562
+nivolumab,Tooth fracture,6,7.137892406582562
+nivolumab,Chronic lymphocytic leukaemia,12,7.137892406582562
+nivolumab,Thinking abnormal,6,7.137892406582562
+nivolumab,Diffuse large B-cell lymphoma recurrent,6,7.137892406582562
+nivolumab,Autoimmune thyroid disorder,6,7.137892406582562
+nivolumab,Encephalitis brain stem,6,7.137892406582562
+nivolumab,Autonomic nervous system imbalance,6,7.137892406582562
+nivolumab,Mycobacterium avium complex infection,6,7.137892406582562
+nivolumab,Product storage error,12,7.137892406582562
+nivolumab,Hyperadrenocorticism,6,7.137892406582562
+nivolumab,Long QT syndrome,6,7.137892406582562
+nivolumab,Hypoparathyroidism,6,7.137892406582562
+nivolumab,Immune-mediated encephalopathy,36,7.137892406582562
+nivolumab,Impetigo,6,7.137892406582562
+nivolumab,Peroneal nerve palsy,6,7.137892406582562
+nivolumab,Peripheral sensorimotor neuropathy,12,7.137892406582562
+nivolumab,Lipodystrophy acquired,6,7.137892406582562
+nivolumab,Graft versus host disease in skin,6,7.137892406582562
+nivolumab,Loose tooth,4,7.137892406582562
+nivolumab,Salivary hypersecretion,6,7.137892406582562
+nivolumab,Mesenteric vein thrombosis,6,7.137892406582562
+nivolumab,Achromotrichia acquired,6,7.137892406582562
+nivolumab,Metastases to stomach,6,7.137892406582562
+nivolumab,Hypercapnia,6,7.137892406582562
+pembrolizumab,Hypersensitivity pneumonitis,31,7.122295944407366
+pembrolizumab,Bicytopenia,31,7.122295944407366
+ipilimumab,Oral disorder,4,7.041730421477257
+ipilimumab,Coeliac disease,4,7.041730421477257
+ipilimumab,Arterial thrombosis,4,7.041730421477257
+lifileucel,Confusional state,6,7.013694131086677
+nivolumab,Hair growth abnormal,9,6.899962659696477
+nivolumab,Hair colour changes,29,6.899962659696477
+pembrolizumab,Varicocele,6,6.892544462329708
+pembrolizumab,Cholangitis infective,6,6.892544462329708
+pembrolizumab,Nail discolouration,12,6.892544462329708
+pembrolizumab,Myxoedema,6,6.892544462329708
+pembrolizumab,IIIrd nerve paresis,3,6.892544462329708
+pembrolizumab,Palliative care,6,6.892544462329708
+pembrolizumab,Incontinence,6,6.892544462329708
+pembrolizumab,Hypoxic-ischaemic encephalopathy,6,6.892544462329708
+pembrolizumab,Reading disorder,3,6.892544462329708
+pembrolizumab,Foetal exposure timing unspecified,12,6.892544462329708
+pembrolizumab,Focal segmental glomerulosclerosis,12,6.892544462329708
+pembrolizumab,Oesophageal adenocarcinoma,6,6.892544462329708
+pembrolizumab,Nephrosclerosis,12,6.892544462329708
+pembrolizumab,Nephrostomy,11,6.892544462329708
+pembrolizumab,Drug level decreased,12,6.892544462329708
+pembrolizumab,Reactive capillary endothelial proliferation,6,6.892544462329708
+pembrolizumab,Epigastric discomfort,12,6.892544462329708
+pembrolizumab,Cervix carcinoma stage IV,5,6.892544462329708
+pembrolizumab,Insulin resistance,6,6.892544462329708
+pembrolizumab,Cervix carcinoma recurrent,11,6.892544462329708
+pembrolizumab,Cervix carcinoma,6,6.892544462329708
+pembrolizumab,Sensorimotor disorder,3,6.892544462329708
+pembrolizumab,Idiopathic intracranial hypertension,10,6.892544462329708
+pembrolizumab,Idiopathic interstitial pneumonia,4,6.892544462329708
+pembrolizumab,Sensitisation,3,6.892544462329708
+pembrolizumab,Sensation of foreign body,6,6.892544462329708
+pembrolizumab,Substance-induced psychotic disorder,6,6.892544462329708
+lifileucel,Weight increased,3,6.785976789168278
+pembrolizumab,Systemic lupus erythematosus,35,6.701084893931661
+pembrolizumab,Hepatitis toxic,23,6.6053551097326375
+nivolumab,Vocal cord paralysis,11,6.543068039367348
+nivolumab,Serositis,11,6.543068039367348
+nivolumab,Keratouveitis,6,6.543068039367348
+nivolumab,Keratoacanthoma,33,6.543068039367348
+nivolumab,Neurological decompensation,11,6.543068039367348
+nivolumab,Pseudomonas test positive,11,6.543068039367348
+nivolumab,Premature baby,11,6.543068039367348
+nivolumab,Product supply issue,11,6.543068039367348
+pembrolizumab,Renal tubular disorder,17,6.509625325533614
+nivolumab,Discomfort,70,6.4058008777022994
+lifileucel,Platelet count decreased,8,6.348005622061746
+nivolumab,Glossitis,16,6.344793250295611
+ipilimumab,Adrenal disorder,19,6.328041527408616
+pembrolizumab,Drug level increased,11,6.318165757135566
+pembrolizumab,Neutropenic colitis,11,6.318165757135566
+pembrolizumab,Leukocyturia,11,6.318165757135566
+pembrolizumab,Cancer surgery,11,6.318165757135566
+pembrolizumab,Rectal perforation,11,6.318165757135566
+pembrolizumab,Gastroenteritis Escherichia coli,11,6.318165757135566
+lifileucel,Atrial fibrillation,7,6.300846665567102
+nivolumab,Paraparesis,21,6.245655855759742
+nivolumab,Spinal cord infection,3,6.186173419038221
+nivolumab,Spinal cord injury,3,6.186173419038221
+nivolumab,Spinal cord compression,26,6.186173419038221
+nivolumab,Intercostal neuralgia,6,6.17130280985784
+nivolumab,Intentional product use issue,498,6.17130280985784
+pembrolizumab,Ill-defined disorder,59,6.161517019355346
+ipilimumab,Autoimmune arthritis,3,6.1615141187926
+ipilimumab,Delusion,3,6.1615141187926
+ipilimumab,Dermatitis allergic,11,6.1615141187926
+ipilimumab,Herpes virus infection,5,6.1615141187926
+ipilimumab,Varicella zoster virus infection,3,6.1615141187926
+ipilimumab,Myoclonus,5,6.1615141187926
+ipilimumab,Diabetic ketosis,3,6.1615141187926
+ipilimumab,Pneumonia cytomegaloviral,4,6.161514118792599
+pembrolizumab,Hypertriglyceridaemia,32,6.126706188737519
+pembrolizumab,Immunotoxicity,16,6.126706188737519
+pembrolizumab,Incorrect product administration duration,16,6.126706188737519
+pembrolizumab,Large intestinal stenosis,9,5.973538534019081
+pembrolizumab,Large intestinal obstruction,26,5.973538534019081
+nivolumab,Venoocclusive liver disease,25,5.9482436721521355
+nivolumab,Tongue oedema,5,5.948243672152135
+nivolumab,Skin irritation,15,5.948243672152135
+nivolumab,Deafness bilateral,5,5.948243672152135
+nivolumab,Abdominal rigidity,5,5.948243672152135
+nivolumab,Sarcopenia,5,5.948243672152135
+nivolumab,Colour blindness acquired,5,5.948243672152135
+nivolumab,Critical illness,5,5.948243672152135
+nivolumab,Gingival discomfort,5,5.948243672152135
+nivolumab,Glomerulonephritis membranous,10,5.948243672152135
+nivolumab,Pulmonary air leakage,5,5.948243672152135
+nivolumab,Product administration error,5,5.948243672152135
+nivolumab,Areflexia,5,5.948243672152135
+nivolumab,Acute lymphocytic leukaemia recurrent,5,5.948243672152135
+nivolumab,Post procedural sepsis,5,5.948243672152135
+nivolumab,Xerosis,10,5.948243672152135
+nivolumab,Tongue ulceration,7,5.948243672152135
+nivolumab,Skin hypertrophy,5,5.948243672152135
+nivolumab,Anaesthetic complication pulmonary,3,5.948243672152135
+nivolumab,Affective disorder,5,5.948243672152135
+nivolumab,Lip dry,5,5.948243672152135
+nivolumab,Listless,5,5.948243672152135
+nivolumab,Metastases to eye,5,5.948243672152135
+nivolumab,Anal haemorrhage,10,5.948243672152135
+nivolumab,Actinic keratosis,5,5.948243672152135
+nivolumab,Anaemia macrocytic,5,5.948243672152135
+ipilimumab,Tinea versicolour,3,5.7507465108730935
+ipilimumab,Thyroxine free decreased,7,5.7507465108730935
+pembrolizumab,Female genital tract fistula,25,5.743787051941424
+pembrolizumab,Status epilepticus,15,5.743787051941424
+pembrolizumab,Stenotrophomonas infection,3,5.743787051941424
+pembrolizumab,Choking sensation,5,5.743787051941423
+pembrolizumab,Muscle contractions involuntary,10,5.743787051941423
+pembrolizumab,C-reactive protein abnormal,20,5.743787051941423
+pembrolizumab,Recurrent cancer,20,5.743787051941423
+pembrolizumab,Pelvic fluid collection,5,5.743787051941423
+pembrolizumab,Lung cyst,5,5.743787051941423
+pembrolizumab,Glycosuria,4,5.743787051941423
+pembrolizumab,Post herpetic neuralgia,5,5.743787051941423
+pembrolizumab,Glucose tolerance impaired,5,5.743787051941423
+pembrolizumab,Subdural haemorrhage,5,5.743787051941423
+pembrolizumab,Carbohydrate antigen 125 increased,5,5.743787051941423
+pembrolizumab,Blood potassium abnormal,5,5.743787051941423
+pembrolizumab,Hepatitis A,10,5.743787051941423
+pembrolizumab,Exposure during pregnancy,5,5.743787051941423
+pembrolizumab,Pleural adhesion,4,5.743787051941423
+pembrolizumab,Hyperferritinaemia,5,5.743787051941423
+pembrolizumab,Oesophageal squamous cell carcinoma,5,5.743787051941423
+pembrolizumab,Kounis syndrome,5,5.743787051941423
+pembrolizumab,Tracheo-oesophageal fistula,5,5.743787051941423
+pembrolizumab,Haemangioma of bone,6,5.743787051941423
+pembrolizumab,Tracheostomy,7,5.743787051941423
+pembrolizumab,HIV test positive,4,5.743787051941423
+pembrolizumab,Non-small cell lung cancer metastatic,10,5.743787051941423
+pembrolizumab,Pleural calcification,3,5.743787051941423
+pembrolizumab,Human rhinovirus test positive,5,5.743787051941423
+pembrolizumab,Pleocytosis,5,5.743787051941423
+pembrolizumab,Apnoea,5,5.743787051941423
+pembrolizumab,Sacral pain,5,5.743787051941423
+pembrolizumab,Gastric mucosal lesion,5,5.743787051941423
+pembrolizumab,Gynaecomastia,5,5.743787051941423
+pembrolizumab,HTLV-1 test positive,4,5.743787051941423
+nivolumab,Tumour pain,24,5.710313925266051
+ipilimumab,Escherichia urinary tract infection,15,5.601376471629637
+ipilimumab,Demyelinating polyneuropathy,5,5.601376471629636
+ipilimumab,Colitis microscopic,20,5.601376471629636
+nivolumab,Fluid retention,14,5.551694094008659
+nivolumab,Diabetic metabolic decompensation,14,5.551694094008659
+nivolumab,Oral fungal infection,14,5.551694094008659
+pembrolizumab,Blood thyroid stimulating hormone abnormal,24,5.514035569863767
+pembrolizumab,Acute interstitial pneumonitis,24,5.514035569863767
+nivolumab,Coronavirus infection,23,5.472384178379965
+pembrolizumab,Febrile infection,19,5.456597699344353
+pembrolizumab,Pulmonary arterial hypertension,19,5.456597699344353
+pembrolizumab,Pulmonary calcification,10,5.456597699344353
+pembrolizumab,Pulmonary artery thrombosis,4,5.456597699344353
+lifileucel,Respiratory failure,8,5.411212559388556
+pembrolizumab,Leriche syndrome,4,5.360867915145329
+pembrolizumab,Peptic ulcer,14,5.360867915145329
+pembrolizumab,Left ventricular hypertrophy,14,5.360867915145329
+pembrolizumab,Dilated cardiomyopathy,14,5.360867915145329
+nivolumab,Lymphocele,20,5.353419304936921
+nivolumab,Lymphangitis,9,5.353419304936921
+nivolumab,Wrong technique in product usage process,9,5.353419304936921
+nivolumab,Vena cava thrombosis,9,5.353419304936921
+nivolumab,Venoocclusive disease,4,5.353419304936921
+nivolumab,Bradyphrenia,9,5.353419304936921
+nivolumab,Macule,9,5.353419304936921
+pembrolizumab,Nail disorder,23,5.28428408778611
+ipilimumab,Respiratory depression,3,5.2812978161079425
+ipilimumab,Duodenitis,26,5.252438265200248
+ipilimumab,Overlap syndrome,8,5.1886434684569265
+pembrolizumab,Lung adenocarcinoma,45,5.169408346747281
+pembrolizumab,Sputum increased,9,5.169408346747281
+pembrolizumab,Anti-glomerular basement membrane disease,9,5.169408346747281
+pembrolizumab,Gastrointestinal obstruction,9,5.169408346747281
+pembrolizumab,Gastrointestinal stenosis,9,5.169408346747281
+pembrolizumab,Muscle fatigue,9,5.169408346747281
+pembrolizumab,Tumour flare,9,5.169408346747281
+nivolumab,Pain in jaw,13,5.155144515865184
+pembrolizumab,Immune-mediated adverse reaction,143,5.133509677672647
+pembrolizumab,Therapy partial responder,651,5.1221991381011875
+nivolumab,Haemorrhoids,43,5.115489558050837
+ipilimumab,Hepatitis fulminant,7,5.0741880978292
+ipilimumab,Retinal detachment,7,5.0741880978292
+nivolumab,Bronchitis,51,5.056007121329316
+nivolumab,Acne,17,5.056007121329315
+pembrolizumab,C-reactive protein decreased,22,5.054532605708453
+nivolumab,Iron deficiency anaemia,21,4.996524684607794
+nivolumab,Bronchiolitis,21,4.996524684607794
+pembrolizumab,Cancer fatigue,13,4.977948778349234
+pembrolizumab,Pharyngeal inflammation,13,4.977948778349234
+ipilimumab,Polyserositis,4,4.92921129503408
+ipilimumab,VIth nerve paralysis,4,4.92921129503408
+ipilimumab,Steroid diabetes,6,4.92921129503408
+ipilimumab,Therapy cessation,12,4.92921129503408
+ipilimumab,Iron deficiency,4,4.92921129503408
+nivolumab,Paralysis,29,4.928544756926055
+pembrolizumab,Product use in unapproved indication,698,4.859591954248622
+pembrolizumab,Lung abscess,21,4.824781123630795
+ipilimumab,Immune-mediated uveitis,23,4.8038923638044
+pembrolizumab,Mouth haemorrhage,25,4.786489209951187
+ipilimumab,Blood thyroid stimulating hormone decreased,17,4.7611700008851905
+nivolumab,Device dislocation,12,4.758594937721709
+nivolumab,Gastrointestinal necrosis,12,4.758594937721709
+nivolumab,Pancreatitis chronic,4,4.758594937721708
+nivolumab,KL-6 increased,4,4.758594937721708
+nivolumab,Acute graft versus host disease in skin,4,4.758594937721708
+nivolumab,Pathogen resistance,4,4.758594937721708
+nivolumab,Paresis,8,4.758594937721708
+nivolumab,Granulomatous lymphadenitis,4,4.758594937721708
+nivolumab,Granulomatous dermatitis,4,4.758594937721708
+nivolumab,Graft versus host disease in gastrointestinal tract,4,4.758594937721708
+nivolumab,Gouty arthritis,8,4.758594937721708
+nivolumab,Choroidal detachment,4,4.758594937721708
+nivolumab,Pseudolymphoma,4,4.758594937721708
+nivolumab,Achromobacter infection,4,4.758594937721708
+nivolumab,Cardiomyopathy acute,4,4.758594937721708
+nivolumab,Bronchial injury,5,4.758594937721708
+nivolumab,Retroperitoneal haemorrhage,4,4.758594937721708
+nivolumab,Renal tubular acidosis,16,4.758594937721708
+nivolumab,Sinus disorder,4,4.758594937721708
+nivolumab,Oesophageal cancer metastatic,8,4.758594937721708
+nivolumab,Shoulder fracture,4,4.758594937721708
+nivolumab,Cerebellar infarction,4,4.758594937721708
+nivolumab,Mastoiditis,4,4.758594937721708
+nivolumab,Sensory disturbance,8,4.758594937721708
+nivolumab,Mean cell haemoglobin decreased,4,4.758594937721708
+nivolumab,Onychalgia,4,4.758594937721708
+nivolumab,Gastrointestinal stoma complication,4,4.758594937721708
+nivolumab,Choroidal neovascularisation,4,4.758594937721708
+nivolumab,Hypertensive heart disease,4,4.758594937721708
+nivolumab,Gastric fistula,4,4.758594937721708
+nivolumab,Anisocoria,4,4.758594937721708
+nivolumab,Anisocytosis,3,4.758594937721708
+nivolumab,Hand fracture,4,4.758594937721708
+nivolumab,Hypogeusia,8,4.758594937721708
+nivolumab,Lung squamous cell carcinoma metastatic,4,4.758594937721708
+nivolumab,Mass,16,4.758594937721708
+nivolumab,Bronchial fistula,8,4.758594937721708
+nivolumab,Ureteric obstruction,8,4.758594937721708
+nivolumab,Telangiectasia,4,4.758594937721708
+nivolumab,Acute polyneuropathy,4,4.758594937721708
+nivolumab,Beta haemolytic streptococcal infection,4,4.758594937721708
+nivolumab,Bickerstaff's encephalitis,3,4.758594937721708
+nivolumab,Diaphragmatic paralysis,8,4.758594937721708
+nivolumab,Bladder disorder,4,4.758594937721708
+nivolumab,Injection site reaction,4,4.758594937721708
+nivolumab,Degenerative bone disease,4,4.758594937721708
+nivolumab,Blood blister,4,4.758594937721708
+nivolumab,Tongue erythema,4,4.758594937721708
+nivolumab,Tongue neoplasm malignant stage unspecified,3,4.758594937721708
+nivolumab,Injection site erythema,4,4.758594937721708
+nivolumab,Necrotising oesophagitis,4,4.758594937721708
+nivolumab,Low birth weight baby,4,4.758594937721708
+nivolumab,Bronchial hyperreactivity,5,4.758594937721708
+nivolumab,Eosinophil count abnormal,4,4.758594937721708
+nivolumab,End stage renal disease,4,4.758594937721708
+nivolumab,Injection site swelling,3,4.758594937721708
+nivolumab,Encephalomyelitis,4,4.758594937721708
+nivolumab,Metastases to spleen,4,4.758594937721708
+ipilimumab,Oesophageal ulcer,5,4.739626245225076
+pembrolizumab,Overdose,33,4.7386243178516745
+pembrolizumab,Overgrowth fungal,3,4.7386243178516745
+pembrolizumab,Haematotoxicity,109,4.637576212308261
+lifileucel,White blood cell count decreased,3,4.6240726793447555
+ipilimumab,Disseminated mucormycosis,3,4.62113558909445
+ipilimumab,Cytomegalovirus test positive,3,4.62113558909445
+ipilimumab,Klebsiella test positive,3,4.62113558909445
+nivolumab,Contusion,31,4.609888845917904
+pembrolizumab,Tracheal stenosis,4,4.595029641553139
+pembrolizumab,Blood creatine increased,12,4.595029641553139
+pembrolizumab,Blood creatine phosphokinase abnormal,4,4.595029641553139
+pembrolizumab,Enterococcus test positive,9,4.595029641553139
+pembrolizumab,Enterobacter pneumonia,4,4.595029641553139
+pembrolizumab,Endotracheal intubation,4,4.595029641553139
+pembrolizumab,Therapeutic response delayed,4,4.595029641553139
+pembrolizumab,Thrombotic stroke,4,4.595029641553139
+pembrolizumab,Primary mediastinal large B-cell lymphoma,4,4.595029641553139
+pembrolizumab,Blood culture positive,4,4.595029641553139
+pembrolizumab,Ophthalmic herpes zoster,4,4.595029641553139
+pembrolizumab,Renal surgery,4,4.595029641553139
+pembrolizumab,Head and neck cancer metastatic,4,4.595029641553139
+pembrolizumab,T-cell lymphoma,4,4.595029641553139
+pembrolizumab,Cardiac death,4,4.595029641553139
+pembrolizumab,Reticulocyte count abnormal,4,4.595029641553139
+pembrolizumab,Subclavian vein thrombosis,4,4.595029641553139
+pembrolizumab,Mucocutaneous toxicity,4,4.595029641553139
+pembrolizumab,Duodenal stenosis,4,4.595029641553139
+pembrolizumab,Extravasation,4,4.595029641553139
+pembrolizumab,Polydipsia,4,4.595029641553139
+pembrolizumab,Home care,4,4.595029641553139
+pembrolizumab,Cauda equina syndrome,4,4.595029641553139
+pembrolizumab,Catheter site rash,12,4.595029641553139
+pembrolizumab,Paraneoplastic dermatomyositis,12,4.595029641553139
+pembrolizumab,Heart failure with reduced ejection fraction,4,4.595029641553139
+pembrolizumab,Computerised tomogram abnormal,4,4.595029641553139
+pembrolizumab,Lung squamous cell carcinoma stage III,4,4.595029641553139
+pembrolizumab,Faeces pale,4,4.595029641553139
+pembrolizumab,Craniotomy,4,4.595029641553139
+pembrolizumab,Body surface area decreased,10,4.595029641553139
+pembrolizumab,Facial paresis,8,4.595029641553139
+pembrolizumab,Intracranial aneurysm,4,4.595029641553139
+pembrolizumab,Body surface area increased,4,4.595029641553139
+pembrolizumab,Gastritis erosive,12,4.595029641553139
+pembrolizumab,Blood urine present,12,4.595029641553139
+pembrolizumab,Creatinine renal clearance abnormal,5,4.595029641553139
+pembrolizumab,Gastrointestinal wall thickening,8,4.595029641553139
+pembrolizumab,Pneumonia necrotising,4,4.595029641553139
+pembrolizumab,Deficiency of bile secretion,4,4.595029641553139
+pembrolizumab,Pneumonia pneumococcal,12,4.595029641553139
+pembrolizumab,Amyotrophic lateral sclerosis,4,4.595029641553139
+pembrolizumab,Gastric ulcer perforation,4,4.595029641553139
+pembrolizumab,Perioral dermatitis,4,4.595029641553139
+pembrolizumab,Dengue fever,4,4.595029641553139
+pembrolizumab,Stoma site infection,3,4.595029641553139
+pembrolizumab,Vaginal infection,4,4.595029641553139
+pembrolizumab,Stoma site haemorrhage,4,4.595029641553139
+pembrolizumab,Computerised tomogram liver abnormal,3,4.595029641553139
+pembrolizumab,Cytomegalovirus gastritis,8,4.595029641553139
+pembrolizumab,Dental operation,3,4.595029641553139
+ipilimumab,Optic neuropathy,7,4.54006303489981
+ipilimumab,Secondary adrenocortical insufficiency,33,4.518443687114573
+ipilimumab,Iridocyclitis,12,4.481101177303709
+ipilimumab,Immune-mediated vasculitis,4,4.481101177303708
+ipilimumab,Metastases to spine,8,4.481101177303708
+ipilimumab,Dysstasia,4,4.481101177303708
+ipilimumab,Spinal fracture,8,4.481101177303708
+pembrolizumab,Emphysema,35,4.467389929287774
+nivolumab,Foetal exposure during pregnancy,15,4.461182754114101
+nivolumab,Foetal growth restriction,5,4.461182754114101
+nivolumab,Sialoadenitis,15,4.461182754114101
+pembrolizumab,Weight fluctuation,31,4.451434965254603
+pembrolizumab,Bronchiectasis,23,4.403570073155092
+pembrolizumab,Catheter site infection,23,4.403570073155092
+ipilimumab,Intracranial pressure increased,5,4.401081513423286
+pembrolizumab,Inappropriate schedule of product administration,399,4.365278159475482
+nivolumab,Ankle fracture,11,4.362045359578232
+nivolumab,Gastric cancer,11,4.362045359578232
+nivolumab,Oligoarthritis,11,4.362045359578232
+nivolumab,Anal ulcer,11,4.362045359578232
+nivolumab,Skin hypopigmentation,11,4.362045359578232
+nivolumab,Nocturia,11,4.362045359578232
+nivolumab,Aphthous ulcer,11,4.362045359578232
+nivolumab,Amnesia,11,4.362045359578232
+nivolumab,Tooth disorder,22,4.362045359578232
+nivolumab,Ulcerative gastritis,11,4.362045359578232
+nivolumab,Metastatic renal cell carcinoma,33,4.362045359578232
+pembrolizumab,Lung infiltration,34,4.3397502170224085
+pembrolizumab,Acquired gene mutation,15,4.307840288956068
+pembrolizumab,Gastric stenosis,15,4.307840288956068
+pembrolizumab,Progressive multifocal leukoencephalopathy,37,4.250402418436654
+pembrolizumab,Prohormone brain natriuretic peptide increased,3,4.250402418436654
+ipilimumab,Hip fracture,10,4.249320081925931
+ipilimumab,Humerus fracture,10,4.249320081925931
+lifileucel,Pleural effusion,7,4.248131811105345
+pembrolizumab,Blood pressure abnormal,48,4.241565822972128
+ipilimumab,Radiation necrosis,11,4.236040956669912
+lifileucel,Infusion related reaction,3,4.2309328968903435
+pembrolizumab,Blood cholesterol increased,11,4.212110504757044
+pembrolizumab,Cardiac ventricular thrombosis,11,4.212110504757044
+pembrolizumab,Infected neoplasm,11,4.212110504757044
+pembrolizumab,Multiple-drug resistance,11,4.212110504757044
+pembrolizumab,Muscle abscess,4,4.212110504757044
+nivolumab,Maternal exposure during pregnancy,14,4.163770570506494
+nivolumab,Osteoporotic fracture,7,4.163770570506494
+nivolumab,Subcutaneous abscess,7,4.163770570506494
+nivolumab,Anorectal discomfort,7,4.163770570506494
+nivolumab,Micturition disorder,7,4.163770570506494
+nivolumab,Liver transplant rejection,7,4.163770570506494
+pembrolizumab,Laryngeal oedema,18,4.135526677397825
+ipilimumab,Klebsiella infection,7,4.107676079195067
+ipilimumab,Immune-mediated optic neuritis,3,4.107676079195066
+ipilimumab,Sarcoidosis,10,4.107676079195066
+ipilimumab,Glomerulonephritis minimal lesion,4,4.107676079195066
+ipilimumab,Gastrointestinal infection,3,4.107676079195066
+ipilimumab,Aphonia,3,4.107676079195066
+ipilimumab,Empyema,9,4.107676079195066
+ipilimumab,Adrenocorticotropic hormone deficiency,24,4.107676079195066
+ipilimumab,Wound complication,4,4.107676079195066
+ipilimumab,Metastases to pancreas,3,4.107676079195066
+ipilimumab,Tachyarrhythmia,3,4.107676079195066
+pembrolizumab,Malignant neoplasm oligoprogression,32,4.084470792491679
+nivolumab,Femur fracture,24,4.078795660904321
+nivolumab,Skin haemorrhage,9,4.044805697063452
+nivolumab,Skin fissures,17,4.044805697063452
+pembrolizumab,Microangiopathic haemolytic anaemia,7,4.020650936358996
+pembrolizumab,Tumour ulceration,7,4.020650936358996
+pembrolizumab,Therapeutic response unexpected,14,4.020650936358996
+pembrolizumab,Red blood cell transfusion,7,4.020650936358996
+pembrolizumab,Noninfective conjunctivitis,3,4.020650936358996
+pembrolizumab,Superficial vein thrombosis,7,4.020650936358996
+pembrolizumab,Gastrointestinal fistula,7,4.020650936358996
+pembrolizumab,Pseudomonal bacteraemia,7,4.020650936358996
+pembrolizumab,Hypotonia,7,4.020650936358996
+pembrolizumab,Carotid arteriosclerosis,4,4.020650936358996
+pembrolizumab,B-cell lymphoma,7,4.020650936358996
+pembrolizumab,Non-small cell lung cancer stage IV,7,4.020650936358996
+pembrolizumab,Microvascular coronary artery disease,21,4.020650936358996
+pembrolizumab,Blood lactate dehydrogenase abnormal,14,4.020650936358996
+pembrolizumab,Phlebitis,7,4.020650936358996
+pembrolizumab,Carditis,7,4.020650936358996
+pembrolizumab,Skin abrasion,7,4.020650936358996
+pembrolizumab,Cutaneous symptom,7,4.020650936358996
+pembrolizumab,Drug tolerance decreased,14,4.020650936358996
+pembrolizumab,Facial pain,7,4.020650936358996
+pembrolizumab,Diaphragm muscle weakness,4,4.020650936358996
+pembrolizumab,Dialysis,7,4.020650936358996
+lifileucel,Haemophagocytic lymphohistiocytosis,3,4.019386252045826
+nivolumab,Vertigo,67,3.985323260341931
+lifileucel,Septic shock,4,3.981106382978723
+nivolumab,Pneumonia legionella,10,3.9654957814347567
+nivolumab,Hydrothorax,10,3.9654957814347567
+nivolumab,Hepatitis B,10,3.9654957814347567
+nivolumab,Renal neoplasm,10,3.9654957814347567
+nivolumab,Obstruction gastric,10,3.9654957814347567
+nivolumab,Fracture,30,3.9654957814347562
+pembrolizumab,Aortic arteriosclerosis,17,3.9057751953201683
+pembrolizumab,Aortic dilatation,4,3.9057751953201683
+nivolumab,Lactic acidosis,26,3.8663583868988876
+nivolumab,Oral herpes,13,3.8663583868988876
+nivolumab,Inguinal hernia,13,3.8663583868988876
+pembrolizumab,Depressed mood,57,3.851716023066602
+ipilimumab,Glucocorticoid deficiency,10,3.8509463242453745
+ipilimumab,Cytomegalovirus infection reactivation,10,3.8509463242453745
+pembrolizumab,Incorrect route of product administration,10,3.829191367960949
+pembrolizumab,Bundle branch block left,10,3.829191367960949
+pembrolizumab,Blood uric acid increased,10,3.829191367960949
+pembrolizumab,Platelet count increased,20,3.829191367960949
+pembrolizumab,Intestinal pseudo-obstruction,10,3.829191367960949
+pembrolizumab,Respiratory symptom,10,3.829191367960949
+nivolumab,Muscle spasms,80,3.8068759501773664
+lifileucel,Acute kidney injury,18,3.797845277523616
+ipilimumab,Retinopathy,4,3.791700996180061
+ipilimumab,Radiculopathy,4,3.791700996180061
+pembrolizumab,Tumour pseudoprogression,145,3.7856778296886655
+pembrolizumab,Tumour rupture,3,3.7856778296886655
+lifileucel,Malaise,7,3.763005647491463
+ipilimumab,Autoimmune lung disease,7,3.7504868549172348
+nivolumab,Limb discomfort,22,3.7388960224956276
+pembrolizumab,Immune-mediated gastrointestinal disorder,13,3.7334615837619256
+pembrolizumab,Hyperpyrexia,13,3.7334615837619256
+pembrolizumab,Campylobacter infection,13,3.7334615837619256
+pembrolizumab,Escherichia test positive,13,3.7334615837619256
+pembrolizumab,Vaginal haemorrhage,13,3.7334615837619256
+pembrolizumab,Adenocarcinoma,13,3.7334615837619256
+ipilimumab,Addison's disease,13,3.7255666764792457
+ipilimumab,Cognitive disorder,22,3.7137893318749917
+nivolumab,Flatulence,28,3.7011293960057725
+nivolumab,Fluid imbalance,3,3.7011293960057725
+ipilimumab,Retinal vasculitis,3,3.6969084712755604
+ipilimumab,Hydrothorax,3,3.6969084712755604
+ipilimumab,Adverse reaction,3,3.6969084712755604
+ipilimumab,Cutaneous vasculitis,9,3.69690847127556
+pembrolizumab,Posterior reversible encephalopathy syndrome,74,3.6960021029883943
+pembrolizumab,Lumbar vertebral fracture,45,3.692434533390915
+ipilimumab,Cortisol decreased,16,3.6512676259511703
+nivolumab,Hyperhidrosis,67,3.6230211457653914
+lifileucel,Pancytopenia,7,3.617845192246985
+pembrolizumab,Pancytopenia,516,3.592477719759727
+pembrolizumab,Leukocytosis,78,3.5841231204114488
+nivolumab,Chorioretinopathy,6,3.568946203291281
+nivolumab,Acute graft versus host disease in liver,3,3.568946203291281
+nivolumab,Cyst,9,3.568946203291281
+nivolumab,Breast pain,12,3.568946203291281
+nivolumab,Crepitations,3,3.568946203291281
+nivolumab,Breath odour,6,3.568946203291281
+nivolumab,Breath sounds abnormal,3,3.568946203291281
+nivolumab,Blood fibrinogen decreased,3,3.568946203291281
+nivolumab,Blood follicle stimulating hormone increased,3,3.568946203291281
+nivolumab,Bronchial wall thickening,3,3.568946203291281
+nivolumab,Body height decreased,3,3.568946203291281
+nivolumab,Blood prolactin increased,3,3.568946203291281
+nivolumab,Blood immunoglobulin M decreased,3,3.568946203291281
+nivolumab,Blood lactate dehydrogenase decreased,3,3.568946203291281
+nivolumab,Laryngeal pain,3,3.568946203291281
+nivolumab,Chronic hepatic failure,4,3.568946203291281
+nivolumab,Blood pressure diastolic increased,6,3.568946203291281
+nivolumab,Laziness,3,3.568946203291281
+nivolumab,Left ventricle outflow tract obstruction,4,3.568946203291281
+nivolumab,Catheter site inflammation,3,3.568946203291281
+nivolumab,Cytogenetic abnormality,3,3.568946203291281
+nivolumab,Chronic graft versus host disease,3,3.568946203291281
+nivolumab,Intestinal metastasis,9,3.568946203291281
+nivolumab,Diabetic coma,3,3.568946203291281
+nivolumab,Diabetic hyperosmolar coma,8,3.568946203291281
+nivolumab,Intestinal haemorrhage,6,3.568946203291281
+nivolumab,Ingrowing nail,3,3.568946203291281
+nivolumab,Induration,3,3.568946203291281
+nivolumab,Immune-mediated polyserositis,3,3.568946203291281
+nivolumab,Immune-mediated cholestasis,9,3.568946203291281
+nivolumab,Iliac artery occlusion,3,3.568946203291281
+nivolumab,IIIrd nerve paralysis,6,3.568946203291281
+nivolumab,Herpes simplex oesophagitis,3,3.568946203291281
+nivolumab,Herpes simplex,9,3.568946203291281
+nivolumab,Aortic valve disease,3,3.568946203291281
+nivolumab,Head discomfort,3,3.568946203291281
+nivolumab,Apraxia,3,3.568946203291281
+nivolumab,Glomerulonephritis minimal lesion,12,3.568946203291281
+nivolumab,Arthropathy,30,3.568946203291281
+nivolumab,Genital erythema,3,3.568946203291281
+nivolumab,Gastrointestinal carcinoma,6,3.568946203291281
+nivolumab,Gastrointestinal angiodysplasia,3,3.568946203291281
+nivolumab,Gastroenteritis viral,6,3.568946203291281
+nivolumab,Gallbladder disorder,12,3.568946203291281
+nivolumab,Feeling of despair,3,3.568946203291281
+nivolumab,Face injury,3,3.568946203291281
+nivolumab,Eyelid disorder,6,3.568946203291281
+nivolumab,Eosinophilic oesophagitis,6,3.568946203291281
+nivolumab,Eczema infected,5,3.568946203291281
+nivolumab,Eczema herpeticum,3,3.568946203291281
+nivolumab,Asphyxia,9,3.568946203291281
+nivolumab,Sarcomatosis,3,3.568946203291281
+nivolumab,Live birth,3,3.568946203291281
+nivolumab,Systemic mycosis,3,3.568946203291281
+nivolumab,Wound,27,3.568946203291281
+nivolumab,Monoplegia,6,3.568946203291281
+nivolumab,Vertebral lesion,3,3.568946203291281
+nivolumab,Mucosal haemorrhage,3,3.568946203291281
+nivolumab,Vascular access site infection,4,3.568946203291281
+nivolumab,Varicose vein,3,3.568946203291281
+nivolumab,Photopsia,6,3.568946203291281
+nivolumab,Tumour perforation,6,3.568946203291281
+nivolumab,Nasal congestion,24,3.568946203291281
+nivolumab,Testicular disorder,3,3.568946203291281
+nivolumab,Neck pain,69,3.568946203291281
+nivolumab,Skin depigmentation,6,3.568946203291281
+nivolumab,Sciatica,9,3.568946203291281
+nivolumab,Skin injury,3,3.568946203291281
+nivolumab,Neuromyelitis optica spectrum disorder,3,3.568946203291281
+nivolumab,Nocardiosis,3,3.568946203291281
+nivolumab,Stoma site cellulitis,4,3.568946203291281
+nivolumab,Still's disease,3,3.568946203291281
+nivolumab,Skin ulcer,57,3.568946203291281
+nivolumab,Optic ischaemic neuropathy,6,3.568946203291281
+nivolumab,Optic nerve cupping,3,3.568946203291281
+nivolumab,Oral mucosal erythema,6,3.568946203291281
+nivolumab,Osteochondrosis,3,3.568946203291281
+nivolumab,Papillitis,3,3.568946203291281
+nivolumab,Mitral valve thickening,3,3.568946203291281
+nivolumab,Mucosal dryness,6,3.568946203291281
+nivolumab,Abdominal mass,3,3.568946203291281
+nivolumab,Microcytic anaemia,3,3.568946203291281
+nivolumab,Retinal vein thrombosis,3,3.568946203291281
+nivolumab,Renal cyst haemorrhage,3,3.568946203291281
+nivolumab,Regurgitation,3,3.568946203291281
+nivolumab,Pneumonia pseudomonal,6,3.568946203291281
+nivolumab,Post procedural fever,6,3.568946203291281
+nivolumab,Megacolon,6,3.568946203291281
+nivolumab,Abdominal lymphadenopathy,6,3.568946203291281
+nivolumab,Macular detachment,3,3.568946203291281
+nivolumab,Premature delivery,6,3.568946203291281
+nivolumab,Pemphigoid,253,3.5409544683635064
+pembrolizumab,Hydronephrosis,40,3.5346381858101066
+ipilimumab,Immune-mediated enterocolitis,218,3.5254857687579704
+ipilimumab,Chronic gastritis,6,3.520865210738629
+ipilimumab,Meningitis,14,3.5208652107386285
+ipilimumab,SJS-TEN overlap,4,3.5208652107386285
+ipilimumab,Giant cell arteritis,4,3.5208652107386285
+ipilimumab,Portal vein thrombosis,4,3.5208652107386285
+pembrolizumab,Toxicity to various agents,263,3.5130604526990568
+pembrolizumab,Tracheal haemorrhage,4,3.5130604526990568
+pembrolizumab,Tracheal fistula,11,3.5130604526990568
+ipilimumab,Enterocolitis,38,3.494590097225654
+nivolumab,Dermatitis acneiform,35,3.4698088087554124
+ipilimumab,Chromaturia,7,3.450447906523856
+ipilimumab,Blood corticotrophin decreased,7,3.450447906523856
+nivolumab,Pulmonary hypertension,29,3.4499813298482387
+pembrolizumab,Conjunctival hyperaemia,9,3.4462722311648544
+pembrolizumab,Blood bilirubin abnormal,9,3.4462722311648544
+pembrolizumab,Splenic infarction,9,3.4462722311648544
+pembrolizumab,Embolism arterial,9,3.4462722311648544
+pembrolizumab,Dyspnoea at rest,9,3.4462722311648544
+pembrolizumab,Quadriparesis,9,3.4462722311648544
+pembrolizumab,Coordination abnormal,9,3.4462722311648544
+pembrolizumab,Lip blister,3,3.446272231164854
+pembrolizumab,Diffuse uveal melanocytic proliferation,3,3.446272231164854
+pembrolizumab,Lung adenocarcinoma stage III,3,3.446272231164854
+pembrolizumab,Lung adenocarcinoma recurrent,3,3.446272231164854
+pembrolizumab,Lip oedema,4,3.446272231164854
+pembrolizumab,Livedo reticularis,6,3.446272231164854
+pembrolizumab,Protein total abnormal,3,3.446272231164854
+pembrolizumab,Clostridium test positive,6,3.446272231164854
+pembrolizumab,Small intestinal perforation,15,3.446272231164854
+pembrolizumab,Metastases to retroperitoneum,3,3.446272231164854
+pembrolizumab,Blood bicarbonate decreased,12,3.446272231164854
+pembrolizumab,Biliary sepsis,3,3.446272231164854
+pembrolizumab,Pericarditis malignant,3,3.446272231164854
+pembrolizumab,Pituitary tumour benign,3,3.446272231164854
+pembrolizumab,Aspartate aminotransferase abnormal,21,3.446272231164854
+pembrolizumab,Ascending flaccid paralysis,3,3.446272231164854
+pembrolizumab,Metastatic carcinoma of the bladder,3,3.446272231164854
+pembrolizumab,Periarticular thenar erythema with onycholysis,7,3.446272231164854
+pembrolizumab,Periarthritis,3,3.446272231164854
+pembrolizumab,Antibiotic level above therapeutic,4,3.446272231164854
+pembrolizumab,Anti-thyroid antibody positive,3,3.446272231164854
+pembrolizumab,Anastomotic leak,12,3.446272231164854
+pembrolizumab,Anaphylactoid reaction,3,3.446272231164854
+pembrolizumab,Aggression,3,3.446272231164854
+pembrolizumab,Pancreatic enlargement,3,3.446272231164854
+pembrolizumab,Mucosal erosion,3,3.446272231164854
+pembrolizumab,Metastases to abdominal wall,4,3.446272231164854
+pembrolizumab,Metabolic function test abnormal,6,3.446272231164854
+pembrolizumab,Ventricular extrasystoles,27,3.446272231164854
+pembrolizumab,Central nervous system lymphoma,3,3.446272231164854
+pembrolizumab,Cerebral haematoma,3,3.446272231164854
+pembrolizumab,Paraneoplastic pemphigus,3,3.446272231164854
+pembrolizumab,Clostridial sepsis,3,3.446272231164854
+pembrolizumab,Dropped head syndrome,6,3.446272231164854
+pembrolizumab,Malignant joint neoplasm,3,3.446272231164854
+pembrolizumab,Colon cancer metastatic,3,3.446272231164854
+pembrolizumab,Colon cancer stage III,6,3.446272231164854
+pembrolizumab,Colostomy,3,3.446272231164854
+pembrolizumab,Linear IgA disease,15,3.446272231164854
+pembrolizumab,Renal abscess,3,3.446272231164854
+pembrolizumab,Intestinal dilatation,4,3.446272231164854
+pembrolizumab,Glomerular filtration rate abnormal,6,3.446272231164854
+pembrolizumab,Epidermal necrosis,6,3.446272231164854
+pembrolizumab,Epididymal cyst,6,3.446272231164854
+pembrolizumab,Herpes zoster oticus,3,3.446272231164854
+pembrolizumab,Herpes zoster meningoencephalitis,3,3.446272231164854
+pembrolizumab,Incisional hernia,3,3.446272231164854
+pembrolizumab,Glossopharyngeal nerve disorder,3,3.446272231164854
+pembrolizumab,Eye oedema,3,3.446272231164854
+pembrolizumab,Eye swelling,3,3.446272231164854
+pembrolizumab,Oesophageal fistula,12,3.446272231164854
+pembrolizumab,Gastrointestinal tube insertion,3,3.446272231164854
+pembrolizumab,Severe cutaneous adverse reaction,6,3.446272231164854
+pembrolizumab,Gastrointestinal stromal tumour,3,3.446272231164854
+pembrolizumab,Gastrointestinal erosion,3,3.446272231164854
+pembrolizumab,Fractured sacrum,3,3.446272231164854
+pembrolizumab,Rectal ulcer,6,3.446272231164854
+pembrolizumab,Troponin abnormal,6,3.446272231164854
+pembrolizumab,Infective exacerbation of chronic obstructive airways disease,3,3.446272231164854
+pembrolizumab,Transfusion reaction,3,3.446272231164854
+pembrolizumab,Type III immune complex mediated reaction,3,3.446272231164854
+pembrolizumab,Intervertebral discitis,3,3.446272231164854
+pembrolizumab,Serratia infection,3,3.446272231164854
+pembrolizumab,Heart failure with preserved ejection fraction,3,3.446272231164854
+pembrolizumab,Intentional product misuse,12,3.446272231164854
+pembrolizumab,Neuroendocrine tumour,3,3.446272231164854
+pembrolizumab,Ecchymosis,3,3.446272231164854
+pembrolizumab,Respiratory muscle weakness,3,3.446272231164854
+pembrolizumab,Heteroplasia,8,3.446272231164854
+ipilimumab,Drug reaction with eosinophilia and systemic symptoms,26,3.445147679324894
+ipilimumab,Hypophysitis,89,3.3746138866002546
+nivolumab,Bell's palsy,17,3.3706714142195433
+ipilimumab,Brain oedema,18,3.3608258829777817
+ipilimumab,Diabetes insipidus,6,3.3608258829777817
+ipilimumab,Haemolysis,6,3.3608258829777817
+ipilimumab,Escherichia sepsis,6,3.3608258829777817
+ipilimumab,Hypopituitarism,30,3.3608258829777817
+pembrolizumab,Myelitis transverse,29,3.331396490126026
+nivolumab,Increased appetite,14,3.331016456405196
+nivolumab,Pharyngitis,14,3.331016456405196
+nivolumab,Photophobia,8,3.331016456405196
+pembrolizumab,Arteriosclerosis,26,3.318632518899489
+nivolumab,Neoplasm,39,3.314021474484761
+ipilimumab,Performance status decreased,8,3.2861408633560534
+ipilimumab,Neuralgia,8,3.2861408633560534
+ipilimumab,Autoimmune haemolytic anaemia,17,3.2733043756085687
+nivolumab,Burning sensation,11,3.271534019683674
+nivolumab,Abscess limb,22,3.271534019683674
+nivolumab,Ocular hyperaemia,11,3.271534019683674
+nivolumab,Superior vena cava syndrome,11,3.271534019683674
+nivolumab,Cataract,41,3.2517065407765
+nivolumab,Palmar-plantar erythrodysaesthesia syndrome,461,3.2451364885942415
+nivolumab,Endocrine toxicity,30,3.244496548446619
+ipilimumab,Ileus paralytic,5,3.2429021677855787
+ipilimumab,Gait inability,10,3.2429021677855787
+ipilimumab,Hypophosphataemia,10,3.2429021677855787
+ipilimumab,Pulmonary sarcoidosis,5,3.2429021677855787
+pembrolizumab,Gastritis haemorrhagic,14,3.216520749087197
+nivolumab,Generalised oedema,35,3.2029004388511497
+nivolumab,Musculoskeletal discomfort,8,3.1723966251478055
+nivolumab,Disseminated mucormycosis,8,3.1723966251478055
+nivolumab,Temperature intolerance,16,3.1723966251478055
+nivolumab,Vestibular disorder,8,3.1723966251478055
+nivolumab,Cytomegalovirus enterocolitis,8,3.1723966251478055
+nivolumab,Hepatic cancer,8,3.1723966251478055
+nivolumab,Urine output decreased,8,3.1723966251478055
+nivolumab,Blood calcium increased,8,3.1723966251478055
+nivolumab,Transient acantholytic dermatosis,8,3.1723966251478055
+nivolumab,Accidental overdose,8,3.1723966251478055
+nivolumab,Small cell lung cancer,8,3.1723966251478055
+pembrolizumab,Blood magnesium decreased,30,3.1329747556044127
+pembrolizumab,Blood creatinine decreased,9,3.118055828196773
+pembrolizumab,Blood creatinine abnormal,19,3.118055828196773
+nivolumab,Influenza like illness,47,3.106305028790559
+nivolumab,Biliary tract infection,13,3.0930867095191106
+nivolumab,Osteolysis,26,3.0930867095191106
+nivolumab,Neoplasm malignant,26,3.0930867095191106
+pembrolizumab,Bone marrow infiltration,4,3.087285540418515
+pembrolizumab,Bone metabolism disorder,5,3.087285540418515
+pembrolizumab,Bone marrow failure,43,3.087285540418515
+ipilimumab,Hidradenitis,3,3.0807570593963
+ipilimumab,Hepatocellular injury,5,3.0807570593963
+ipilimumab,Hypoproteinaemia,3,3.0807570593963
+ipilimumab,Enterocolitis haemorrhagic,3,3.0807570593963
+ipilimumab,Feeling hot,6,3.0807570593963
+ipilimumab,Pancreatic failure,7,3.0807570593963
+ipilimumab,Superior vena cava syndrome,3,3.0807570593963
+ipilimumab,Pemphigus,4,3.0807570593962996
+nivolumab,Troponin I increased,31,3.0732592306119364
+pembrolizumab,Therapy change,8,3.0633530943687597
+pembrolizumab,Alanine aminotransferase abnormal,16,3.0633530943687597
+pembrolizumab,Prostate cancer metastatic,8,3.0633530943687597
+pembrolizumab,Cortisol abnormal,8,3.0633530943687597
+pembrolizumab,Onycholysis,8,3.0633530943687597
+pembrolizumab,Cytomegalovirus test positive,8,3.0633530943687597
+pembrolizumab,Bronchopleural fistula,8,3.0633530943687597
+pembrolizumab,Streptococcal bacteraemia,8,3.0633530943687597
+pembrolizumab,Renal arteriosclerosis,16,3.0633530943687597
+pembrolizumab,Oophorectomy bilateral,3,3.0633530943687597
+pembrolizumab,Lung consolidation,24,3.0633530943687592
+nivolumab,Renal cancer,18,3.0590967456782407
+nivolumab,Pulmonary alveolar haemorrhage,18,3.0590967456782407
+nivolumab,Procedural pain,18,3.0590967456782407
+lifileucel,Urinary tract infection,4,3.0556737588652485
+nivolumab,Restlessness,23,3.040213432433313
+ipilimumab,Non-small cell lung cancer,31,3.0318561536915967
+ipilimumab,Malignant melanoma,15,3.030252845307836
+nivolumab,Gastrooesophageal reflux disease,61,3.023690533344002
+lifileucel,Thrombocytopenia,9,3.01453968903437
+ipilimumab,Capillary leak syndrome,11,3.0122957914097155
+nivolumab,Aphasia,43,3.009111504735786
+ipilimumab,Post procedural complication,9,2.9974933550882916
+ipilimumab,Lymphocytic hypophysitis,8,2.987400784869139
+pembrolizumab,Medication error,13,2.9867692670095405
+pembrolizumab,Left ventricular failure,13,2.9867692670095405
+pembrolizumab,Acute generalised exanthematous pustulosis,26,2.9867692670095405
+pembrolizumab,Thyroid hormones decreased,13,2.9867692670095405
+nivolumab,Tendonitis,5,2.9741218360760673
+nivolumab,Neck mass,5,2.9741218360760673
+nivolumab,Thrombophlebitis,5,2.9741218360760673
+nivolumab,Lung neoplasm,10,2.9741218360760673
+nivolumab,Pneumonia staphylococcal,5,2.9741218360760673
+nivolumab,Pustule,5,2.9741218360760673
+nivolumab,Diverticular perforation,10,2.9741218360760673
+nivolumab,Thyroid stimulating hormone deficiency,5,2.9741218360760673
+nivolumab,Device related sepsis,15,2.9741218360760673
+nivolumab,Thyroid stimulating immunoglobulin increased,4,2.9741218360760673
+nivolumab,Glomerulosclerosis,5,2.9741218360760673
+nivolumab,Uterine leiomyoma,5,2.9741218360760673
+nivolumab,Escherichia bacteraemia,10,2.9741218360760673
+nivolumab,Eye disorder,20,2.9741218360760673
+nivolumab,Tenderness,15,2.9741218360760673
+nivolumab,Galactorrhoea,5,2.9741218360760673
+nivolumab,Food intolerance,5,2.9741218360760673
+nivolumab,Campylobacter gastroenteritis,5,2.9741218360760673
+nivolumab,Systemic infection,30,2.9741218360760673
+nivolumab,Dyskinesia,5,2.9741218360760673
+nivolumab,Parotitis,5,2.9741218360760673
+nivolumab,Soft tissue necrosis,5,2.9741218360760673
+nivolumab,Solar lentigo,4,2.9741218360760673
+nivolumab,Hypochromic anaemia,5,2.9741218360760673
+nivolumab,Obliterative bronchiolitis,5,2.9741218360760673
+nivolumab,Tongue disorder,5,2.9741218360760673
+nivolumab,Tendon disorder,5,2.9741218360760673
+nivolumab,Nasopharyngitis,80,2.9741218360760673
+nivolumab,Bladder tamponade,5,2.9741218360760673
+nivolumab,Adenocarcinoma of colon,5,2.9741218360760673
+nivolumab,Adjustment disorder with depressed mood,3,2.9741218360760673
+pembrolizumab,Dermatitis bullous,85,2.9589206025152786
+ipilimumab,Autoimmune colitis,24,2.957526777020448
+ipilimumab,Crohn's disease,6,2.957526777020448
+nivolumab,Liver disorder,236,2.955337908690324
+pembrolizumab,Product prescribing issue,23,2.935713382103394
+pembrolizumab,Haematocrit decreased,23,2.935713382103394
+ipilimumab,Erysipelas,10,2.9340543422821903
+nivolumab,General physical condition abnormal,69,2.9316343812749808
+lifileucel,Pyrexia,15,2.899668217347155
+ipilimumab,Gastrointestinal disorder,38,2.8905868705446767
+nivolumab,Eye pain,17,2.8891469264738943
+nivolumab,Lymphocytic hypophysitis,29,2.8749844415401986
+pembrolizumab,Paronychia,15,2.871893525970712
+pembrolizumab,Primary adrenal insufficiency,25,2.871893525970712
+pembrolizumab,Hyperphosphataemia,5,2.8718935259707115
+pembrolizumab,Normochromic normocytic anaemia,5,2.8718935259707115
+pembrolizumab,Obesity,5,2.8718935259707115
+pembrolizumab,Bronchitis bacterial,5,2.8718935259707115
+pembrolizumab,BK virus infection,8,2.8718935259707115
+pembrolizumab,Oedema mucosal,5,2.8718935259707115
+pembrolizumab,Thyroxine increased,5,2.8718935259707115
+pembrolizumab,Swelling of eyelid,5,2.8718935259707115
+pembrolizumab,Polycythaemia,5,2.8718935259707115
+pembrolizumab,Colectomy,5,2.8718935259707115
+pembrolizumab,Radiation injury,5,2.8718935259707115
+pembrolizumab,Hepatorenal syndrome,5,2.8718935259707115
+pembrolizumab,Dysentery,5,2.8718935259707115
+pembrolizumab,B-cell small lymphocytic lymphoma,5,2.8718935259707115
+pembrolizumab,Gene mutation,10,2.8718935259707115
+pembrolizumab,Fasciitis,5,2.8718935259707115
+pembrolizumab,Blood prolactin decreased,5,2.8718935259707115
+pembrolizumab,Oesophageal wall hypertrophy,5,2.8718935259707115
+pembrolizumab,Creatinine renal clearance decreased,10,2.8718935259707115
+pembrolizumab,Chorea,10,2.8718935259707115
+pembrolizumab,Bronchogram abnormal,5,2.8718935259707115
+pembrolizumab,Myxoedema coma,5,2.8718935259707115
+pembrolizumab,Vaginal fistula,5,2.8718935259707115
+pembrolizumab,Paraneoplastic neurological syndrome,5,2.8718935259707115
+nivolumab,Limbic encephalitis,12,2.8551569626330253
+ipilimumab,Hallucination,9,2.843775747135046
+ipilimumab,Muscle twitching,3,2.8437757471350458
+ipilimumab,Full blood count abnormal,3,2.8437757471350458
+pembrolizumab,Blood urea increased,47,2.841663067802599
+nivolumab,Immune-mediated cholangitis,38,2.825415744272264
+ipilimumab,Sinusitis,11,2.8240273044466084
+nivolumab,Acute myeloid leukaemia,64,2.8199081112424937
+ipilimumab,Depressed level of consciousness,8,2.8166921685909028
+pembrolizumab,Thrombotic microangiopathy,49,2.814455655451298
+ipilimumab,Immune-mediated nephritis,29,2.8139198337792974
+pembrolizumab,Hodgkin's disease,22,2.8080736698380293
+ipilimumab,Fulminant type 1 diabetes mellitus,18,2.807778585778906
+nivolumab,Osteonecrosis,33,2.804172016871721
+ipilimumab,Immune-mediated cystitis,5,2.800688235814818
+pembrolizumab,Renal cyst,17,2.7898394252286915
+pembrolizumab,Hepatitis cholestatic,34,2.7898394252286915
+pembrolizumab,Therapeutic product effect incomplete,109,2.782545727384956
+pembrolizumab,Therapeutic product ineffective,6,2.782545727384956
+pembrolizumab,Therapeutic product effect prolonged,4,2.782545727384956
+nivolumab,Rash macular,35,2.7758470470043295
+nivolumab,Renal pain,7,2.7758470470043295
+nivolumab,Renal transplant failure,3,2.7758470470043295
+nivolumab,Blepharitis,7,2.7758470470043295
+nivolumab,Mental impairment,7,2.7758470470043295
+nivolumab,Sputum discoloured,7,2.7758470470043295
+nivolumab,Immune-mediated cytopenia,7,2.7758470470043295
+nivolumab,Hyperleukocytosis,7,2.7758470470043295
+pembrolizumab,Accident,12,2.7570177849318833
+pembrolizumab,Accidental exposure to product,7,2.7570177849318833
+pembrolizumab,Systemic scleroderma,12,2.7570177849318833
+ipilimumab,Uveitis,31,2.748301261619721
+pembrolizumab,Neutropenia,849,2.739592812976556
+ipilimumab,Streptococcal infection,4,2.7384507194633776
+ipilimumab,Nephrectomy,4,2.7384507194633776
+nivolumab,Astigmatism,4,2.7361920891899825
+nivolumab,Asthma,23,2.7361920891899825
+lifileucel,Hypokalaemia,3,2.721459441489362
+nivolumab,Myelitis,16,2.7191971072695473
+ipilimumab,Hypertensive crisis,9,2.705054978982117
+nivolumab,Campylobacter colitis,5,2.703747123705516
+nivolumab,Cachexia,75,2.703747123705516
+ipilimumab,Metastases to adrenals,7,2.6956624269717624
+ipilimumab,Endocrine disorder,7,2.6956624269717624
+pembrolizumab,Enterovesical fistula,7,2.6804339575726646
+pembrolizumab,Diverticulum,7,2.6804339575726646
+pembrolizumab,Enuresis,3,2.6804339575726646
+pembrolizumab,Hepatitis D,8,2.6804339575726646
+pembrolizumab,Autoimmune cholangitis,7,2.6804339575726646
+pembrolizumab,Antisynthetase syndrome,7,2.6804339575726646
+pembrolizumab,Faecaloma,7,2.6804339575726646
+pembrolizumab,Gallbladder enlargement,7,2.6804339575726646
+pembrolizumab,Gallbladder rupture,3,2.6804339575726646
+pembrolizumab,Gamma-glutamyltransferase abnormal,5,2.6804339575726646
+pembrolizumab,Hepatic necrosis,7,2.6804339575726646
+pembrolizumab,Hepatitis C,7,2.6804339575726646
+pembrolizumab,Lymphatic disorder,7,2.6804339575726646
+pembrolizumab,Tumour obstruction,7,2.6804339575726646
+pembrolizumab,Renal cell carcinoma recurrent,7,2.6804339575726646
+pembrolizumab,Respiratory rate increased,7,2.6804339575726646
+pembrolizumab,Cushing's syndrome,7,2.6804339575726646
+pembrolizumab,Muscle atrophy,21,2.680433957572664
+ipilimumab,Lymphangiosis carcinomatosa,5,2.678919182083739
+nivolumab,Body temperature increased,27,2.676709652468461
+nivolumab,Energy increased,9,2.6767096524684604
+nivolumab,Pneumonia fungal,9,2.6767096524684604
+nivolumab,Oropharyngeal discomfort,9,2.6767096524684604
+nivolumab,Mastitis,9,2.6767096524684604
+nivolumab,Hyperammonaemic encephalopathy,5,2.6767096524684604
+nivolumab,Hyperammonaemia,9,2.6767096524684604
+nivolumab,Hepatobiliary disease,9,2.6767096524684604
+nivolumab,Glossodynia,18,2.6767096524684604
+nivolumab,Pseudomembranous colitis,9,2.6767096524684604
+nivolumab,Engraftment syndrome,19,2.6767096524684604
+pembrolizumab,Cardiotoxicity,79,2.669171630019838
+pembrolizumab,Ejection fraction decreased,88,2.6602803187939226
+nivolumab,Fulminant type 1 diabetes mellitus,67,2.656882173561287
+nivolumab,Diverticulitis,60,2.6436638542898376
+pembrolizumab,White blood cell count abnormal,23,2.642142043893055
+pembrolizumab,Ischaemia,23,2.642142043893055
+pembrolizumab,Anal abscess,23,2.642142043893055
+ipilimumab,Pelvic abscess,3,2.6406489080539712
+ipilimumab,Skin hyperpigmentation,3,2.6406489080539712
+ipilimumab,Limbic encephalitis,3,2.6406489080539712
+ipilimumab,Swelling face,6,2.6406489080539712
+nivolumab,Hypercalcaemia,97,2.6226347099943506
+nivolumab,Chylothorax,11,2.6172272157469396
+nivolumab,Hypernatraemia,11,2.6172272157469396
+nivolumab,Pulmonary thrombosis,11,2.6172272157469396
+nivolumab,Escherichia infection,22,2.6172272157469396
+nivolumab,Coronary artery stenosis,11,2.6172272157469396
+pembrolizumab,Cerebral ischaemia,25,2.6108122963370106
+ipilimumab,Amylase increased,11,2.6067944348737924
+ipilimumab,Hepatitis acute,11,2.6067944348737924
+nivolumab,Blood pressure fluctuation,24,2.5955972387572954
+ipilimumab,Wheezing,4,2.5943217342284632
+ipilimumab,Periorbital oedema,4,2.5943217342284632
+pembrolizumab,Squamous cell carcinoma of lung,9,2.5847041733736407
+pembrolizumab,Peripheral T-cell lymphoma unspecified,9,2.5847041733736407
+nivolumab,Ear pain,13,2.577572257932592
+lifileucel,Cardiac failure,3,2.573991195891416
+ipilimumab,Feeling cold,5,2.5672975494969164
+nivolumab,Malnutrition,69,2.565180083615608
+ipilimumab,Lipase increased,22,2.557609634215796
+ipilimumab,Enteritis,23,2.553420265445582
+ipilimumab,Diplopia,12,2.549592049155559
+nivolumab,Enterocolitis infectious,15,2.5492472880652004
+nivolumab,Presyncope,30,2.5492472880652004
+nivolumab,No adverse event,64,2.5379173001182442
+nivolumab,Deafness,17,2.5280035606646574
+ipilimumab,Altered state of consciousness,8,2.527800664120041
+pembrolizumab,Hip arthroplasty,8,2.5272663028542266
+pembrolizumab,Peripheral artery stenosis,3,2.5272663028542266
+pembrolizumab,SARS-CoV-2 test positive,22,2.5272663028542266
+pembrolizumab,Peripheral arterial occlusive disease,11,2.5272663028542266
+pembrolizumab,Hilar lymphadenopathy,11,2.5272663028542266
+pembrolizumab,Neonatal respiratory depression,18,2.5272663028542266
+pembrolizumab,Necrotising myositis,11,2.5272663028542266
+pembrolizumab,Myasthenic syndrome,57,2.5184297073897013
+nivolumab,Escherichia sepsis,19,2.5114806615753458
+nivolumab,Tachypnoea,19,2.5114806615753458
+nivolumab,Sarcoid-like reaction,21,2.498262342303897
+pembrolizumab,Exposure to SARS-CoV-2,13,2.488974389174617
+pembrolizumab,Fungal endocarditis,6,2.488974389174617
+pembrolizumab,Fungaemia,13,2.488974389174617
+pembrolizumab,Extramedullary haemopoiesis,3,2.488974389174617
+pembrolizumab,Autoimmune hypothyroidism,39,2.4889743891746168
+nivolumab,Non-cardiac chest pain,25,2.478434863396723
+nivolumab,Dysgeusia,129,2.4752368829278235
+ipilimumab,Guillain-Barre syndrome,14,2.46460564751704
+ipilimumab,Pulmonary granuloma,4,2.46460564751704
+ipilimumab,Fluid intake reduced,3,2.46460564751704
+ipilimumab,Myelodysplastic syndrome,5,2.46460564751704
+ipilimumab,Cerebral disorder,3,2.46460564751704
+ipilimumab,Quality of life decreased,3,2.46460564751704
+ipilimumab,Urinary bladder haemorrhage,3,2.46460564751704
+ipilimumab,Hypervolaemia,3,2.46460564751704
+ipilimumab,Arthritis,39,2.4646056475170397
+pembrolizumab,Pneumoperitoneum,15,2.46162302226061
+nivolumab,Subacute cutaneous lupus erythematosus,31,2.458607384489549
+nivolumab,Subacute hepatic failure,4,2.458607384489549
+pembrolizumab,Tubulointerstitial nephritis,365,2.4520260514135903
+pembrolizumab,Hyperuricaemia,17,2.441109497075105
+ipilimumab,Hypomagnesaemia,20,2.4162800465853334
+pembrolizumab,Red blood cell count decreased,21,2.4123905618153976
+pembrolizumab,Drug resistance mutation,9,2.3959797416669937
+pembrolizumab,Drug resistance,73,2.3959797416669937
+ipilimumab,Myopathy,12,2.3851022395326194
+pembrolizumab,Myocardial fibrosis,6,2.3821601036472853
+pembrolizumab,Myelosuppression,197,2.3821601036472853
+nivolumab,Distributive shock,6,2.3792974688608544
+nivolumab,Mesenteric panniculitis,6,2.3792974688608544
+nivolumab,Metastases to lymph nodes,54,2.3792974688608544
+nivolumab,Deafness neurosensory,6,2.3792974688608544
+nivolumab,Bronchospasm,10,2.3792974688608544
+nivolumab,Radiation skin injury,12,2.3792974688608544
+nivolumab,Bronchitis chronic,6,2.3792974688608544
+nivolumab,Pulmonary pain,6,2.3792974688608544
+nivolumab,Brain injury,6,2.3792974688608544
+nivolumab,Skin necrosis,12,2.3792974688608544
+nivolumab,Pneumonia klebsiella,6,2.3792974688608544
+nivolumab,Bronchial disorder,6,2.3792974688608544
+nivolumab,Scratch,6,2.3792974688608544
+nivolumab,Scrotal abscess,4,2.3792974688608544
+nivolumab,Scrotal dermatitis,4,2.3792974688608544
+nivolumab,Hepatic infection,6,2.3792974688608544
+nivolumab,Skin oedema,5,2.3792974688608544
+nivolumab,Immunodeficiency,12,2.3792974688608544
+nivolumab,Keratitis,12,2.3792974688608544
+nivolumab,Coma scale abnormal,6,2.3792974688608544
+nivolumab,Cerebellar haemorrhage,6,2.3792974688608544
+nivolumab,Helicobacter gastritis,6,2.3792974688608544
+nivolumab,Apathy,6,2.3792974688608544
+nivolumab,Mitral valve incompetence,14,2.379297468860854
+nivolumab,Enterobacter sepsis,13,2.379297468860854
+nivolumab,Nerve injury,4,2.379297468860854
+nivolumab,Enteritis infectious,4,2.379297468860854
+nivolumab,Enterocutaneous fistula,4,2.379297468860854
+nivolumab,Diabetic nephropathy,4,2.379297468860854
+nivolumab,Anosmia,4,2.379297468860854
+nivolumab,Methaemoglobinaemia,4,2.379297468860854
+nivolumab,Metastases to pancreas,8,2.379297468860854
+nivolumab,Diplegia,4,2.379297468860854
+nivolumab,Extradural haematoma,4,2.379297468860854
+nivolumab,Extradural neoplasm,4,2.379297468860854
+nivolumab,Eye movement disorder,4,2.379297468860854
+nivolumab,Lichen sclerosus,4,2.379297468860854
+nivolumab,Anti-thyroid antibody increased,4,2.379297468860854
+nivolumab,Food aversion,4,2.379297468860854
+nivolumab,Intestinal ulcer,4,2.379297468860854
+nivolumab,Adrenal mass,4,2.379297468860854
+nivolumab,Bowel movement irregularity,8,2.379297468860854
+nivolumab,Glaucoma,4,2.379297468860854
+nivolumab,IgA nephropathy,14,2.379297468860854
+nivolumab,Hypotony of eye,4,2.379297468860854
+nivolumab,Eyelid oedema,8,2.379297468860854
+nivolumab,Pleuropericarditis,3,2.379297468860854
+nivolumab,Cryoglobulinaemia,4,2.379297468860854
+nivolumab,Respiratory arrest,8,2.379297468860854
+nivolumab,Renal colic,4,2.379297468860854
+nivolumab,Depressive symptom,4,2.379297468860854
+nivolumab,Pleurocutaneous fistula,4,2.379297468860854
+nivolumab,Renal disorder,46,2.379297468860854
+nivolumab,Renal vein thrombosis,4,2.379297468860854
+nivolumab,Organic brain syndrome,4,2.379297468860854
+nivolumab,Organ failure,4,2.379297468860854
+nivolumab,Purulent discharge,4,2.379297468860854
+nivolumab,Retinal artery occlusion,4,2.379297468860854
+nivolumab,Spermatogenesis abnormal,4,2.379297468860854
+nivolumab,Oesophageal stenosis,8,2.379297468860854
+nivolumab,Cranial nerve disorder,4,2.379297468860854
+nivolumab,Cerebral artery embolism,4,2.379297468860854
+nivolumab,Oral dysaesthesia,4,2.379297468860854
+nivolumab,Cardiac murmur,4,2.379297468860854
+ipilimumab,Bone lesion,5,2.369813122612538
+pembrolizumab,Agranulocytosis,70,2.3650887860935272
+ipilimumab,Vitiligo,23,2.3619137455371635
+ipilimumab,Paraparesis,4,2.3472434738257526
+ipilimumab,Retching,4,2.3472434738257526
+ipilimumab,Aplasia pure red cell,7,2.3313837206242267
+pembrolizumab,Skin reaction,71,2.3303364610733777
+pembrolizumab,Skin squamous cell carcinoma recurrent,8,2.3303364610733777
+ipilimumab,Pneumonia bacterial,13,2.321729957805907
+nivolumab,Hospitalisation,80,2.321265823278882
+ipilimumab,Ear pain,3,2.310567794547225
+pembrolizumab,Eschar,4,2.2975148207765694
+pembrolizumab,Eosinophil count decreased,23,2.2975148207765694
+pembrolizumab,Dermatitis exfoliative,6,2.2975148207765694
+pembrolizumab,Xeroderma,8,2.2975148207765694
+pembrolizumab,Autonomic neuropathy,4,2.2975148207765694
+pembrolizumab,Axillary pain,4,2.2975148207765694
+pembrolizumab,Colorectal adenoma,5,2.2975148207765694
+pembrolizumab,Cerebral atrophy,4,2.2975148207765694
+pembrolizumab,Enzyme level increased,4,2.2975148207765694
+pembrolizumab,Enterocolitis haemorrhagic,10,2.2975148207765694
+pembrolizumab,BRAF gene mutation,4,2.2975148207765694
+pembrolizumab,Skin atrophy,10,2.2975148207765694
+pembrolizumab,Brain cancer metastatic,6,2.2975148207765694
+pembrolizumab,Dermatosis,4,2.2975148207765694
+pembrolizumab,Vascular compression,4,2.2975148207765694
+pembrolizumab,Dermo-hypodermitis,6,2.2975148207765694
+pembrolizumab,Drug effect less than expected,4,2.2975148207765694
+pembrolizumab,BRCA1 gene mutation,4,2.2975148207765694
+pembrolizumab,Biliary colic,4,2.2975148207765694
+pembrolizumab,Tonic clonic movements,6,2.2975148207765694
+pembrolizumab,Angina unstable,4,2.2975148207765694
+pembrolizumab,Tongue operation,3,2.2975148207765694
+pembrolizumab,Bronchial carcinoma,12,2.2975148207765694
+pembrolizumab,Brain fog,8,2.2975148207765694
+pembrolizumab,Tongue fungal infection,4,2.2975148207765694
+pembrolizumab,Biliary cyst,7,2.2975148207765694
+pembrolizumab,Dysgraphia,4,2.2975148207765694
+pembrolizumab,Lung adenocarcinoma stage IV,10,2.2975148207765694
+pembrolizumab,Radiation oesophagitis,10,2.2975148207765694
+pembrolizumab,Anger,14,2.2975148207765694
+pembrolizumab,Amyotrophy,4,2.2975148207765694
+pembrolizumab,Hypercholesterolaemia,6,2.2975148207765694
+pembrolizumab,Hypercoagulation,4,2.2975148207765694
+pembrolizumab,Neuritis cranial,4,2.2975148207765694
+pembrolizumab,Renal function test abnormal,14,2.2975148207765694
+pembrolizumab,Neuroendocrine carcinoma of the cervix,4,2.2975148207765694
+pembrolizumab,Hypertensive urgency,4,2.2975148207765694
+pembrolizumab,Hepatitis E,4,2.2975148207765694
+pembrolizumab,"Hallucination, visual",6,2.2975148207765694
+pembrolizumab,Pulmonary infarction,4,2.2975148207765694
+pembrolizumab,Haemolytic uraemic syndrome,8,2.2975148207765694
+pembrolizumab,Pulmonary function test decreased,4,2.2975148207765694
+pembrolizumab,Ileal perforation,8,2.2975148207765694
+pembrolizumab,Ileal stenosis,6,2.2975148207765694
+pembrolizumab,Noninfective encephalitis,6,2.2975148207765694
+pembrolizumab,Respiratory acidosis,4,2.2975148207765694
+pembrolizumab,Granulomatous liver disease,4,2.2975148207765694
+pembrolizumab,Injury,12,2.2975148207765694
+pembrolizumab,Ocular discomfort,4,2.2975148207765694
+pembrolizumab,Psoas abscess,4,2.2975148207765694
+pembrolizumab,Inner ear disorder,3,2.2975148207765694
+pembrolizumab,Rhinitis allergic,6,2.2975148207765694
+pembrolizumab,Ureteritis,4,2.2975148207765694
+pembrolizumab,Urethral obstruction,5,2.2975148207765694
+pembrolizumab,Joint range of motion decreased,4,2.2975148207765694
+pembrolizumab,Odynophagia,16,2.2975148207765694
+pembrolizumab,Fungal oesophagitis,4,2.2975148207765694
+pembrolizumab,Secondary amyloidosis,4,2.2975148207765694
+pembrolizumab,Folliculitis,10,2.2975148207765694
+pembrolizumab,Abdominal sepsis,4,2.2975148207765694
+pembrolizumab,Colonic fistula,8,2.2975148207765694
+pembrolizumab,Mixed liver injury,24,2.2975148207765694
+pembrolizumab,Symptom masked,4,2.2975148207765694
+pembrolizumab,Throat tightness,6,2.2975148207765694
+pembrolizumab,Abdominal infection,30,2.297514820776569
+nivolumab,Blood creatine phosphokinase increased,83,2.2962987199471034
+ipilimumab,Hospitalisation,19,2.2954660442560666
+ipilimumab,Disseminated intravascular coagulation,16,2.292656416294921
+nivolumab,Tobacco abuse,5,2.2877860277508213
+nivolumab,Tinnitus,25,2.2877860277508213
+ipilimumab,Facial paralysis,10,2.2820422662194813
+ipilimumab,Haematoma,5,2.2820422662194813
+ipilimumab,Failure to thrive,9,2.2634133497605466
+ipilimumab,Clostridium difficile infection,9,2.2634133497605466
+nivolumab,Hepatitis B reactivation,17,2.247114276146362
+nivolumab,Metastases to pleura,17,2.247114276146362
+nivolumab,Hypovolaemia,17,2.247114276146362
+ipilimumab,Metastases to pleura,4,2.240550588651854
+ipilimumab,Skin erosion,4,2.240550588651854
+ipilimumab,Heart rate decreased,4,2.240550588651854
+ipilimumab,Drug effective for unapproved indication,10,2.240550588651854
+ipilimumab,Thrombotic thrombocytopenic purpura,4,2.240550588651854
+nivolumab,Hypoacusis,32,2.2393387942219802
+pembrolizumab,Hepatic steatosis,37,2.237053904440344
+pembrolizumab,Therapeutic response decreased,37,2.237053904440344
+pembrolizumab,Monocyte count abnormal,3,2.233694964643887
+pembrolizumab,Cholelithiasis,35,2.233694964643887
+pembrolizumab,Mobility decreased,35,2.233694964643887
+pembrolizumab,Electrocardiogram T wave abnormal,4,2.2257174826273016
+pembrolizumab,Electrocardiogram QT prolonged,62,2.2257174826273016
+pembrolizumab,Electrocardiogram ST segment depression,3,2.2257174826273016
+ipilimumab,Staphylococcal sepsis,7,2.211825581105036
+nivolumab,Central nervous system vasculitis,13,2.2093476496565074
+nivolumab,Papule,13,2.2093476496565074
+nivolumab,Cerebellar ataxia,8,2.2093476496565074
+ipilimumab,Abdominal pain lower,5,2.200540756711643
+ipilimumab,Neoplasm recurrence,5,2.200540756711643
+pembrolizumab,Neuropathy peripheral,439,2.1926282746106827
+ipilimumab,Drug ineffective for unapproved indication,45,2.191842967159423
+pembrolizumab,Nephritis,145,2.1917082171881748
+pembrolizumab,Nephrogenic anaemia,3,2.1917082171881748
+pembrolizumab,Nephrocalcinosis,3,2.1917082171881748
+ipilimumab,Ageusia,8,2.1907605755707023
+nivolumab,Lung cancer metastatic,11,2.181022679789116
+nivolumab,Xerophthalmia,11,2.181022679789116
+ipilimumab,Metastases to central nervous system,32,2.178656925981914
+pembrolizumab,Myocardial injury,17,2.1698751085112042
+ipilimumab,Type 1 diabetes mellitus,48,2.1666862835314635
+nivolumab,Autoimmune myositis,20,2.162997698964413
+pembrolizumab,Neoplasm progression,320,2.1623668901426534
+ipilimumab,Peripheral motor neuropathy,7,2.15652994157741
+pembrolizumab,Periorbital oedema,15,2.153920144478034
+pembrolizumab,Superinfection bacterial,8,2.153920144478034
+pembrolizumab,Periostitis,3,2.153920144478034
+pembrolizumab,Superinfection,15,2.153920144478034
+ipilimumab,Vogt-Koyanagi-Harada disease,4,2.143135345666991
+nivolumab,Serum ferritin increased,9,2.1413677219747687
+nivolumab,Malignant pleural effusion,18,2.1413677219747687
+nivolumab,Cardiomegaly,9,2.1413677219747687
+nivolumab,Swollen tongue,9,2.1413677219747687
+nivolumab,Peripheral ischaemia,18,2.1413677219747687
+pembrolizumab,Atrioventricular block second degree,13,2.133406619292529
+pembrolizumab,Type IV hypersensitivity reaction,13,2.133406619292529
+pembrolizumab,Erectile dysfunction,13,2.133406619292529
+ipilimumab,Epilepsy,19,2.128523059219262
+pembrolizumab,Ileus,50,2.1273285377560827
+ipilimumab,Pulmonary sepsis,5,2.1246600409629655
+nivolumab,Humerus fracture,25,2.124372740054334
+nivolumab,Hypersomnia,16,2.11493108343187
+nivolumab,Cell death,32,2.11493108343187
+nivolumab,Skin lesion,55,2.1106671094733382
+pembrolizumab,Normocytic anaemia,11,2.106055252378522
+pembrolizumab,Epstein-Barr virus infection,11,2.106055252378522
+pembrolizumab,Extremity necrosis,11,2.106055252378522
+pembrolizumab,Eye contusion,3,2.106055252378522
+pembrolizumab,Nasal dryness,11,2.106055252378522
+nivolumab,Blood disorder,23,2.1047631455307556
+pembrolizumab,Endocarditis noninfective,9,2.0886498370696085
+pembrolizumab,Endocarditis,20,2.0886498370696085
+lifileucel,Anaemia,10,2.0821686103445205
+nivolumab,Head injury,21,2.0818852852532475
+nivolumab,Pneumothorax spontaneous,7,2.081885285253247
+nivolumab,Glycosylated haemoglobin increased,7,2.081885285253247
+nivolumab,Secondary hypothyroidism,7,2.081885285253247
+nivolumab,Blindness unilateral,7,2.081885285253247
+nivolumab,Gastrointestinal motility disorder,7,2.081885285253247
+nivolumab,Discouragement,7,2.081885285253247
+nivolumab,Hyperaesthesia,7,2.081885285253247
+nivolumab,Pain of skin,7,2.081885285253247
+nivolumab,Impaired healing,61,2.07338779429303
+nivolumab,Insomnia,94,2.070870019193706
+pembrolizumab,Hyperlipidaemia,9,2.0677633386989127
+pembrolizumab,Cerebellar stroke,9,2.0677633386989127
+pembrolizumab,Stress,18,2.0677633386989127
+nivolumab,Agitation,26,2.0620578063460733
+pembrolizumab,Cardiomyopathy,52,2.059840873799683
+nivolumab,Movement disorder,19,2.054847814016192
+nivolumab,Mucocutaneous leishmaniasis,8,2.054847814016192
+ipilimumab,Eczema,14,2.0538380395975335
+ipilimumab,Large intestine perforation,16,2.053838039597533
+ipilimumab,International normalised ratio increased,3,2.053838039597533
+ipilimumab,Metastatic renal cell carcinoma,6,2.053838039597533
+ipilimumab,Meningitis aseptic,12,2.053838039597533
+ipilimumab,Necrosis,4,2.053838039597533
+ipilimumab,Chronic obstructive pulmonary disease,16,2.053838039597533
+ipilimumab,Secretion discharge,3,2.053838039597533
+nivolumab,Fat necrosis,4,2.048264777541083
+nivolumab,Fanconi syndrome,5,2.048264777541083
+nivolumab,Fall,198,2.048264777541083
+nivolumab,Rhinitis,12,2.0393978304521605
+nivolumab,Lichen planus pemphigoides,12,2.0393978304521605
+nivolumab,Tricuspid valve incompetence,12,2.0393978304521605
+pembrolizumab,Nephropathy toxic,92,2.0324169568408115
+pembrolizumab,Left ventricular dysfunction,23,2.0324169568408115
+pembrolizumab,Neurological symptom,23,2.0324169568408115
+nivolumab,Foetal distress syndrome,3,2.0323165879853127
+nivolumab,Flushing,41,2.0323165879853127
+ipilimumab,Radiation pneumonitis,15,2.031268390810747
+pembrolizumab,Pulmonary nocardiosis,8,2.029471425019303
+pembrolizumab,Pulmonary necrosis,8,2.029471425019303
+pembrolizumab,Pulmonary mass,53,2.029471425019303
+nivolumab,Blood sodium decreased,29,2.0294007822636697
+pembrolizumab,Pyelonephritis,30,2.0272189595087378
+nivolumab,Pleurisy,17,2.022402848531726
+nivolumab,Pancreatic disorder,17,2.022402848531726
+pembrolizumab,Polymyalgia rheumatica,44,2.021813042283381
+nivolumab,Venous thrombosis,22,2.0132517044207225
+nivolumab,Pancreatic fistula,3,2.0132517044207225
+nivolumab,Pancreatic failure,22,2.0132517044207225
+ipilimumab,Rebound effect,8,2.0119229775649305
+pembrolizumab,Gastrointestinal pain,7,2.010325468179498
+pembrolizumab,Psychotic disorder,7,2.010325468179498
+pembrolizumab,Nephrolithiasis,14,2.010325468179498
+pembrolizumab,Blood loss anaemia,7,2.010325468179498
+ipilimumab,Colitis,171,2.0030777838660354
+nivolumab,Taste disorder,170,2.002379057952204
